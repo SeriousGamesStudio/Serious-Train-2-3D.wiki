@@ -4,38 +4,39 @@
 |:-------|:--------|:---------------|:-----------|
 | Acción, Rol | VieJóven(12 - 30)    |1 Jugador| PC  
 
-### Descripción
+## Descripción
 El ciudadano kane de juegos de trenes con zombis
 
 
-### Portada
+## Portada
 portada del juego
 
-### Historia
+## Historia
 La mejor.
 
-### 5 Primeros minutos del Juego
+## 5 Primeros minutos del Juego
 Los mejores 5 minutos de tu vida
 
-### Jugabilidad
+## Jugabilidad
 Para poder explicar correctamente este apartado del juego, vamos a dividirlo en varios aspectos.
-#### Mecánica
+
+### Mecánica
 guay
 
-#### Dinámica
+### Dinámica
 rapida
 
-
-#### Estética
+### Estética
 Bonica
 
-### Menús
+## Menús
+super lit
 
-### Localidades
+## Localidades
 las mas guays
 
-### Personajes
-#### el prota
+## Personajes
+### el prota
 el vaquero 
 
 
@@ -49,6 +50,7 @@ el vaquero
 
 ### NPC's
 #### Zombies
+feos, guapos no discriminamos, son todos bienvenidos.
 
 ### Referencias
 - las que haiga
