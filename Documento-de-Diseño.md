@@ -41,14 +41,17 @@ el vaquero
 
 ### Objetos
 #### Slots
+| imagen | Nombre del slot | descripcion|
+|:-------|:--------|:-----------|
+| <img src="suace" width="100">   | nombre generico | descripcion generica|
+
 #### Yoqse
 
 ### NPC's
+#### Zombies
 
 ### Referencias
-- The binding of Isaac.
-- Enter the gungeon.
-- The brave little toaster.
+- las que haiga
 
 ### Agradecimientos
 - Universidad Complutense de Madrid.
