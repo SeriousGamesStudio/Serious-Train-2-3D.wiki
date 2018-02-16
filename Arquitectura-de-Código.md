@@ -5,4 +5,4 @@ Aquí expondremos la arquitectura del proyecto cuando terminemos de definirla
 - Paradigma:
 - Jerarquía de clases:
 - API por Objetos
-- [Descriptión de Objetos]()
+- [Descriptión de Objetos](https://github.com/SeriousGamesStudio/Serious-Train-2-3D/wiki/Objetos)
