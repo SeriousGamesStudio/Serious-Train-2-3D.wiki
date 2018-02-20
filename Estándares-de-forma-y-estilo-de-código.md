@@ -70,7 +70,52 @@ bool moveTo(Object & obj, Direcction dir);
 ```
 Estos comentarios deben ir en el `.h` **nunca** en el `.cpp` .
 
-***
+- Las clases, en los `.h` deben mantener esta la siguiente forma  
+```
+class Example: public ExampleFather
+{
+public:
+//Lo primero constructoras en orden creciente de número de argumentos seguido por la destructora
+    Example();
+    Example(/*args*/);
+    ~Example();
+// A continuación API publica sobre operaciones q
+    int move(int x, int y);
+    bool update();
+//Seguido por sobrecarga de operadores (si es necesario)
+/////////////////////OPERATORS//////////////////////////////
+   bool operator==(const Example& other);
 
+////////////////////////////////////////////////////////////
+//Por último en esta sección getters y setters con el formato
+///////////GETTERS AND SETTERS//////////////////////////////
+    //bool _active
+    inline bool getActive() { return _active; };
+    inline void setActive(bool value) { _active = value; };
+
+    //Position _pos
+    inline Position getPosition() {return _pos;};
+    inline void setPosition(Position& pos) { _pos = pos;};
+/////////////////////////////////////////////////////////////
+//A continuación atributos públicos (aunque no suelen haber por el encapsulamiente
+public:
+    Message* msg;
+//Ahora los métodos privados
+private:
+    void CalculatePosition();
+    bool blablabla();
+
+//Seguido de los atributos privados
+private:
+    bool _active;
+    Position _pos;
+//En el caso de ser necesario por último irían los protected
+protected:
+    int id;
+protected:
+    int getId();
+}
+```
+***
 ***Aunque se alenta al comentario del código, éste debe ser lo más estático posible**.
 Es decir, se comenta la **funcionalidad** del código, pero no el **cómo**. Ya que las implementación de un método puede cambiar muchas veces los comentarios se suele quedar obsoletos y confundir más que ayudar, se prefiere el paradigma del _**self-explanatory code**_. Los comentarios se deben minimizar a las API, donde suelen tener un ciclo de vida mucho mayor (puede que cambies la implementación de un método 50 veces, pero seguirá haciendo la función que debe hacer, y casi seguro tomará los mismos argumentos y devolverá el mismo valor, por lo que su descripción no debería quedar obsoleta). Es decir: comentarios en `.h` -> **bien**; comentarios en `.cpp` -> **mal**.
