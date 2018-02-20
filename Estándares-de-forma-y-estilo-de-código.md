@@ -25,10 +25,11 @@ fácil para todos.
 - Se permite la definición de _getters_ y/o _setters_ en el `.h`, pero **siempre** precedido con su correspondiente `inline`
 - Siempre que sea posible utilizar _lista de inicialización_ en las constructoras. De esta forma nos aseguramos que todas las variables están inicializadas antes de ejecutar cualquier otro código.
 Por ejemplo:
-`Personaje(Position pos_, Sprite& sprite_): pos(pos_), sprite(sprite_)
+```
+Personaje(Position pos_, Sprite& sprite_): pos(pos_), sprite(sprite_)
 {
 }
-`
+```
 - Se permite y se alenta a la utilización de los valores booleanos implícitos en el control de flujo de código, así como la aritmética booleana.
 - Los operadores ternarios son **bien**.
 ### Para poder identificar de forma facil y sencilla la naturaleza de las variables y tipos se ha de utilizar el siguiente canon de codificación:
@@ -38,13 +39,20 @@ Por ejemplo:
 - Si vas a llamar de la misma forma a un parámetro que al parámetro que inicializa usa un guión bajo '_' como **sufijo** del **parámetro** .
 Ejemplo:
 Asumimos:
-`class Personaje{
+
+```
+class Personaje{
     ...
     Position pos;
     ...
-}`
+}
+```
 Entonces:
- `Personaje (Position pos_, ...): pos(pos_), ...`
+ ```
+Personaje (Position pos_, ...): pos(pos_), ...
+{
+}
+```
 - Queda prohibido el uso de _magic numbers_. Se debe reemplazar cada constante por su respectivo `#define` o su definición como `const` (más c++ correct) que identifique lo que representa en código.
 - Siempre se debe usar indentación en cada bloque de código. Estandardizado a 4 espacios.
 - Cada `#define` deberá ser escrito en letras mayúsculas sin excepción. Si la definición consiste en más de una palabra, estas deberán separarse por guiones bajos ('_') `POR_EJEMPLO_ASI`.
@@ -97,7 +105,7 @@ public:
     inline Position getPosition() {return _pos;};
     inline void setPosition(Position& pos) { _pos = pos;};
 /////////////////////////////////////////////////////////////
-//A continuación atributos públicos (aunque no suelen haber por el encapsulamiente
+//A continuación atributos públicos (aunque no suelen haber por el encapsulamiento)
 public:
     Message* msg;
 //Ahora los métodos privados
