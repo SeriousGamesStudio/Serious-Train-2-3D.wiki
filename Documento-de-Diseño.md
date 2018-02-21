@@ -52,15 +52,15 @@ las mas guays
 el vaquero 
 
 ### Armas
-| imagen | Nombre  | descripcion|
-|:-------|:--------|:-----------|
+| imagen | Nombre  | descripcion|Daño|Cadencia|Recarga|Cargador|Alcance|
+|:-------|:--------|:-----------|:-------|:-------|:-------|:-------|:-------|
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
 
 ### Objetos
 #### Slots
-| imagen | Nombre del slot | descripcion|Daño|Cadencia|Recarga|Cargador|Alcance|
-|:-------|:--------|:-----------|:-------|:-------|:-------|:-------|:-------|
+| imagen | Nombre del slot | descripcion|
+|:-------|:--------|:-----------|
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
 #### Yoqse
