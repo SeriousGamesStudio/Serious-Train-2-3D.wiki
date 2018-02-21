@@ -99,8 +99,8 @@ el vaquero
 
 ### Enemigos
 #### Zombies
-| Imagen | Nombre  | Descripción|Daño|Velocidad|Habilidad Especial|
-|:-------|:--------|:-----------|:-------|:-------|:-------|
+| Imagen | Nombre  | Descripción|Daño|Vida|Velocidad|Habilidad Especial|
+|:-------|:--------|:-----------|:-------|:-------|:-------|:-------|
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
 ### Referencias
