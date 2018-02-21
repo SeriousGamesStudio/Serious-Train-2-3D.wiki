@@ -145,13 +145,20 @@ el vaquero
 
  Asignaciones:
 - En programación :
-	1 - Introducir cámara
-	2 - Introducir personaje (acciones y eventos)
-	3 - Introducir plano
-        4 - Introducir objetos estáticos
-        5 - Introducir enemigos
-        6 - Introducir armas
-        7 - Introducir menús	
+	
+        1 - Estética de menús
+
+        2 - Estética del tren
+
+        3 - Enemigos
+
+        4 - Personaje
+
+        5 - Armas
+
+        6 - Objetos
+
+        7 - Ambientación fuera del tren 
 
 
 #### Hitos:
