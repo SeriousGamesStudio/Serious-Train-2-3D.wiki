@@ -51,6 +51,11 @@ las mas guays
 ### el prota
 el vaquero 
 
+### Armas
+| imagen | Nombre  | descripcion|
+|:-------|:--------|:-----------|
+| <img src="suace" width="100">   | nombre generico | descripcion generica|
+
 
 ### Objetos
 #### Slots
