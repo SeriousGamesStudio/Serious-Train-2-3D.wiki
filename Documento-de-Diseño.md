@@ -132,13 +132,13 @@ el vaquero
 
         2 - Mapa
 
-        3 - Niveles lineales y niveles especiales
+        3 - Niveles lineales y niveles especiales                                    Alex
 
         4 - Definir armas
 
-        5 - Definir enemigos
+        5 - Definir enemigos                                                         Alex
 
-        6 - Definir objetos
+        6 - Definir objetos                                                          Alex
 
 
 #### Producción
