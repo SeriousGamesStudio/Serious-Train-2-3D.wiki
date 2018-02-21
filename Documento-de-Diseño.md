@@ -109,6 +109,7 @@ el vaquero
  Asignaciones:
 - En arte:
 
+
 	1 - Estética de menús
 
         2 - Estética del tren
