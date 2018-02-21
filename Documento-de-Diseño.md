@@ -124,21 +124,21 @@ el vaquero
 
         6 - Objetos
 
-        7 - Ambientación fuera del tren                                              Alex
+        7 - Ambientación fuera del tren                               Alex, Toscana
 
 - En jugabilidad:
 
-        1 - Historia
+        1 - Historia                                                  Toscana
 
-        2 - Mapa
+        2 - Mapa                                                      Toscana
 
-        3 - Niveles lineales y niveles especiales                                    Alex
+        3 - Niveles lineales y niveles especiales                     Alex
 
-        4 - Definir armas
+        4 - Definir armas                                             Toscana
 
-        5 - Definir enemigos                                                         Alex
+        5 - Definir enemigos                                          Alex
 
-        6 - Definir objetos                                                          Alex
+        6 - Definir objetos                                           Alex
 
 
 #### Producción
