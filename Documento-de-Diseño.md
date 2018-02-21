@@ -112,6 +112,8 @@ el vaquero
 
 	1 - Estética de menús
 
+        1 - Estética de menús
+
         2 - Estética del tren
 
         3 - Enemigos
