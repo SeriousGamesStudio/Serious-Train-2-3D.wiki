@@ -31,20 +31,21 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 ### Mecánica
 - Cámara FPS.
-- Disparar.
-- Diferentes Armas.
-- Cargador y munición que el jugador puede portar finita.
+- Movimiento del jugador WASD
+- Disparar y apuntar con el ratón.
+- Cambio de arma (2 en principio por nivel) con la rueda del ratón o Q.
+- Recarga (Cargador y munición que el jugador puede portar finita) con la R.
 - Munición infinita en una parte designada del tren.
-- Defensas automáticas del tren.
-- Matar zombies.
-- Proteger el tren.
-- Los zombies destruyen mercancía cuando atacan el tren.
-- Comprar armas, mejoras y defensas automáticas para el tren (con mejoras)
-- Radar y esquema del tren que muestre la situación de los zombies y si el tren está siendo atacado.
+- Defensas automáticas del tren, colocadas antes del nivel (objetos de slots) con la E.
+- Todos los controles los podrá cambiar el jugador en un menú por si desea otros.
 
 
 ### Dinámica
-- Limpiar oleadas para proteger el tren
+- Matar zombies. Limpiar oleadas para proteger el tren.
+- Los zombies destruyen mercancía cuando atacan el tren.
+- Se proporcionará más o menos recompensas al final del nivel en función de la vida del tren (mercancías).
+- Con las recompensas comprar armas, mejoras y defensas automáticas para el tren (con mejoras).
+- Radar y esquema del tren que muestre la situación de los zombies y si el tren está siendo atacado.
 - Administrar la munición
 
 ### Estética
