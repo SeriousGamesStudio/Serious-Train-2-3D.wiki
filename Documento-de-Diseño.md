@@ -59,8 +59,8 @@ el vaquero
 
 ### Objetos
 #### Slots
-| imagen | Nombre del slot | descripcion|
-|:-------|:--------|:-----------|
+| imagen | Nombre del slot | descripcion|Daño|Cadencia|Recarga|Cargador|Alcance|
+|:-------|:--------|:-----------|:-------|:-------|:-------|:-------|:-------|
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
 #### Yoqse
