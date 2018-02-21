@@ -65,7 +65,7 @@ el vaquero
 
 #### Yoqse
 
-### Enemies
+### Enemigos
 #### Zombies
 feos, guapos no discriminamos, son todos bienvenidos.
 
