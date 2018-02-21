@@ -51,13 +51,31 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - Radar y esquema del tren que muestre el vagón que está siendo atacado (alarma).
 - GUI con la vida del tren (cambia de color), nivel actual, arma, munición.
 - Trayecto del tren →  km recorridos/ km totales y porcentaje.    
-- Administrar la munición
+- Administrar la munición.
 
 ### Estética
-Bonica
+
+- 3 vagones + locomotora.								
+- 2 ventanas por vagón.				
+- Estética del tren: cubierto todo							
+- Tren por dentro? Diferencia entre vagones? vagones al aire libre?						
+- Romper cristales(plus)			                                                              
+- Ciertos niveles que haya mucha oscuridad y casi no veas, niebla ,etc…(efectos atmosféricos)
+- Estética general apagada sombría
+
 
 ## Menús
-super lit
+
+- Menú pausa       →  continuar, salir, reiniciar nivel, controles(¿), sonido, gráficos 
+- Menú inicio      →  simple, modo historia, controles, cambio idioma		 
+- Menú historia    →  para mostrar la historia, se puede saltar (como Non Solum)
+- Menú controles   →  controles que se puedan cambiar			               
+- Menú taller      →  antes de comenzar nivel, seleccionar las dos armas y los items para los slots
+                      tres apartados: tren, tienda(comprar) y mapa
+- Menú mapa        → entre ciudades, historia lineal y posibilidad de hacer viajes libres (misiones especiales)
+                     para conseguir dinero					
+- Menú ganar 									
+- Menú perder      → imagen o animación rápida, preguntar si se reinicia o se vuelve al menú anterior	
 
 ## Localidades
 las mas guays
