@@ -1,7 +1,7 @@
 # Serious Games Studio
 
 ## Non Solum 2
- _ now on 3D!
+  _now on 3D!_
 
 | Genero | Público | Modos de juego | Plataforma |
 |:-------|:--------|:---------------|:-----------|
