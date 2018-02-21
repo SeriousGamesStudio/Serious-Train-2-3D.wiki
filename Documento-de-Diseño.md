@@ -96,7 +96,6 @@ el vaquero
 |:-------|:--------|:-----------|
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
-#### Yoqse
 
 ### Enemigos
 #### Zombies
