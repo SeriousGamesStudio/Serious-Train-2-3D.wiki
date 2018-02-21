@@ -1,7 +1,7 @@
 Aquí se definen los objetos que componen el juego
 
 ***
-# Entitys
+# Entities
 ### Player
 Objeto con el que se identifica el jugador, bla bla bla
 #### Componentes:
