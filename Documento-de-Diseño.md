@@ -124,7 +124,7 @@ el vaquero
 
         6 - Objetos
 
-        7 - Ambientación fuera del tren 
+        7 - Ambientación fuera del tren                                              Alex
 
 - En jugabilidad:
 
@@ -146,19 +146,23 @@ el vaquero
  Asignaciones:
 - En programación :
 	
-        1 - Estética de menús
+        1 - Introducir cámara
 
-        2 - Estética del tren
+        2 - Introducir personaje
 
-        3 - Enemigos
+        3 - Introducir acciones y eventos
 
-        4 - Personaje
+        4 - Introducir plano
 
-        5 - Armas
+        5 - Introducir objetos estáticos
 
-        6 - Objetos
+        6 - Introducir enemigos
 
-        7 - Ambientación fuera del tren 
+        7 - Introducir armas
+      
+        8 - Introducir menús
+
+        9 - Introducir animaciones
 
 
 #### Hitos:
