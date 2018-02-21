@@ -48,7 +48,9 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - Los zombies destruyen mercancía cuando atacan el tren.
 - Se proporcionará más o menos recompensas al final del nivel en función de la vida del tren (mercancías).
 - Con las recompensas comprar armas, mejoras y defensas automáticas para el tren (con mejoras).
-- Radar y esquema del tren que muestre la situación de los zombies y si el tren está siendo atacado.
+- Radar y esquema del tren que muestre el vagón que está siendo atacado (alarma).
+- GUI con la vida del tren (cambia de color), nivel actual, arma, munición.
+- Trayecto del tren →  km recorridos/ km totales y porcentaje.    
 - Administrar la munición
 
 ### Estética
