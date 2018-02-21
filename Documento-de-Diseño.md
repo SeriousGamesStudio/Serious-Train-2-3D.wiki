@@ -103,6 +103,41 @@ el vaquero
 |:-------|:--------|:-----------|:-------|:-------|:-------|:-------|
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
+### Planificación
+#### Pre-producción
+
+ Asignaciones:
+- En arte:
+	1 - Estéticas de menús
+	2 - Estética del tren
+        3 - Enemigos
+        4 - Personaje
+        5 - Armas
+        6 - Objetos
+        7 - Ambientación fuera del tren 
+- En jugabilidad:
+       	1 - Historia
+	2 - Mapa 
+	3 - Niveles lineales y niveles especiales				Alex
+	4 - Definir armas
+	5 - Definir Enemigos							Alex
+	6 - Definir Objetos							Alex
+
+#### Producción
+
+ Asignaciones:
+- En programación :
+	1 - Introducir cámara
+	2 - Introducir personaje (acciones y eventos)
+	3 - Introducir plano
+        4 - Introducir objetos estáticos
+        5 - Introducir enemigos
+        6 - Introducir armas
+        7 - Introducir menús	
+
+
+#### Hitos:
+
 ### Referencias
 - Non Solum
 - Resident evil
