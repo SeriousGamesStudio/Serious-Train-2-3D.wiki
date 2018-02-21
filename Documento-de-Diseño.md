@@ -108,20 +108,35 @@ el vaquero
 
  Asignaciones:
 - En arte:
+
 	1 - Estéticas de menús
+
 	2 - Estética del tren
+
         3 - Enemigos
+
         4 - Personaje
+
         5 - Armas
+
         6 - Objetos
+
         7 - Ambientación fuera del tren 
+
 - En jugabilidad:
+
        	1 - Historia
+
 	2 - Mapa 
+
 	3 - Niveles lineales y niveles especiales				Alex
+
 	4 - Definir armas
+
 	5 - Definir Enemigos							Alex
+
 	6 - Definir Objetos							Alex
+
 
 #### Producción
 
