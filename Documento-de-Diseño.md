@@ -120,7 +120,7 @@ el vaquero
 
         4 - Personaje
 
-        5 - Armas
+        5 - Armas                                                     Toscana
 
         6 - Objetos
 
@@ -134,7 +134,7 @@ el vaquero
 
         3 - Niveles lineales y niveles especiales                     Alex
 
-        4 - Definir armas                                             Toscana
+        4 - Definir armas                                             
 
         5 - Definir enemigos                                          Alex
 
