@@ -12,7 +12,12 @@ Es un survival FPS con grandes influencias de tower defense. El objetivo princip
 portada del juego
 
 ## Historia
-La mejor.
+(provisional)
+-En la primera parte de nuestro juego, Sam McConaughey acaba llegando a una ciudad fortificada donde se encontraban los pocos supervivientes que había. Consiguió tras sus duros viajes exterminar a una gran mayoría de los infectados. Los suficientes como para que los supervivientes pudieran asentarse en pequeñas colonias en el país más seguro que había. 
+Tras unos años sin ser vistos y aparentemente ya exterminados del todo, vuelven a verse pequeñas apariciones puntuales de infectados. Hasta que la situación en tan solo un par de semanas se vuelve insostenible de nuevo. Los pocos supervivientes tienen que construir asentamientos bien fortificados y defendidos.
+Sam, infectado en uno de sus viajes, decide poner fin a su vida antes de convertirse en uno de ellos. Sus últimas palabras fueron que tú, su único hijo, herede el famoso Ubi Trinus, el tren con el que Sam recorrió medio mundo salvando a la humanidad. Ahora es hora de que tú la salves, con los conocimientos que te transmitió eres el único capaz de desplazarse entre los asentamientos gracias a la poderosa máquina para transportar todo tipo de mercancías y alimentos. 
+Sumérgete de nuevo en el Ubi Trinus, lucha y sobrevive o toda la humanidad se extinguirá… Esta vez de verdad.
+
 
 ## 5 Primeros minutos del Juego
 Los mejores 5 minutos de tu vida
