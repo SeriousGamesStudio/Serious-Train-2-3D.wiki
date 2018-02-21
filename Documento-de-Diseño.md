@@ -87,7 +87,7 @@ el vaquero
 ### Armas
 |Imagen|Nombre|Descripción|Daño|Cadencia|Recarga|Cargador|Alcance|
 |:-------|:--------|:-----------|:-------|:-------|:-------|:-------|:------|
-| <img src="suace" width="100">   | nombre generico | descripcion generica|
+| <img src="suace" width="100">   |
 
 
 ### Objetos
