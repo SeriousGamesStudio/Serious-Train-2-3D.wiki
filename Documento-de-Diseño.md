@@ -110,7 +110,7 @@ el vaquero
 - En arte:
 
 
-	1 - Estética de menús
+	
 
         1 - Estética de menús
 
