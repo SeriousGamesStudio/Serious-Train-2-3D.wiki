@@ -31,12 +31,15 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 ### Mecánica
 - Cámara FPS.
-- Movimiento del jugador WASD
+- Movimiento del jugador WASD.
 - Disparar y apuntar con el ratón.
+- Sprintar con el Shift.
 - Cambio de arma (2 en principio por nivel) con la rueda del ratón o Q.
 - Recarga (Cargador y munición que el jugador puede portar finita) con la R.
 - Munición infinita en una parte designada del tren.
 - Defensas automáticas del tren, colocadas antes del nivel (objetos de slots) con la E.
+- Otras interacciones en niveles especiales (echar carbón, reparar...)
+- ESC para pausar.
 - Todos los controles los podrá cambiar el jugador en un menú por si desea otros.
 
 
