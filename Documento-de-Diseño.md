@@ -1,4 +1,7 @@
-# Serious Train 2 3D
+# Serious Games Studio
+
+## Non Solum 2
+ now on 3D
 
 | Genero | Público | Modos de juego | Plataforma |
 |:-------|:--------|:---------------|:-----------|
