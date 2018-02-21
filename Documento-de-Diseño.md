@@ -8,14 +8,14 @@
 | Acción, Rol | VieJóven(12 - 30)    |1 Jugador| PC  
 
 ## Descripción breve
-Es un survival FPS con grandes influencias de tower defense. El objetivo principal del juego es proteger el tren (y su mercancía) en el que el jugador se encuentra las de oleadas de zombies que lo atacan. Tras superar el nivel el jugador vende la mercancía que ha logrado rescatar para comprar mejoras de armas para él y defensas automáticas para el tren
+Es un survival FPS con grandes influencias de tower defense. El objetivo principal del juego es proteger el tren desde dentro (y su mercancía) en el que el jugador se encuentra las de oleadas de zombies que lo atacan. Tras superar el nivel el jugador vende la mercancía que ha logrado rescatar para comprar mejoras de armas para él y defensas automáticas para el tren.
 
 
 ## Portada
 portada del juego
 
 ## Historia
-(provisional)
+(provisional, lo que más mola es que la historia vaya muy ligada al desarrollo de los niveles)
 
 -En la primera parte de nuestro juego, Sam McConaughey acaba llegando a una ciudad fortificada donde se encontraban los pocos supervivientes que había. Consiguió tras sus duros viajes exterminar a una gran mayoría de los infectados. Los suficientes como para que los supervivientes pudieran asentarse en pequeñas colonias en el país más seguro que había. 
 Tras unos años sin ser vistos y aparentemente ya exterminados del todo, vuelven a verse pequeñas apariciones puntuales de infectados. Hasta que la situación en tan solo un par de semanas se vuelve insostenible de nuevo. Los pocos supervivientes tienen que construir asentamientos bien fortificados y defendidos.
@@ -73,7 +73,7 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - Menú taller      →  antes de comenzar nivel, seleccionar las dos armas y los items para los slots
                       tres apartados: tren, tienda(comprar) y mapa
 - Menú mapa        → entre ciudades, historia lineal y posibilidad de hacer viajes libres (misiones especiales)
-                     para conseguir dinero					
+                     para conseguir dinero. Los niveles van a ser muchos y cortos.					
 - Menú ganar 									
 - Menú perder      → imagen o animación rápida, preguntar si se reinicia o se vuelve al menú anterior	
 
@@ -104,7 +104,11 @@ el vaquero
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
 ### Referencias
-- las que haiga
+- Non Solum
+- Resident evil
+- Serious Sam
+- Paladins
+
 
 ### Agradecimientos
 - Universidad Complutense de Madrid.
