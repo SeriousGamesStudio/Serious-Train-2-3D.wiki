@@ -128,17 +128,17 @@ el vaquero
 
 - En jugabilidad:
 
-       	1 - Historia
+        1 - Historia
 
-	2 - Mapa 
+        2 - Mapa
 
-	3 - Niveles lineales y niveles especiales				Alex
+        3 - Niveles lineales y niveles especiales
 
-	4 - Definir armas
+        4 - Definir armas
 
-	5 - Definir Enemigos							Alex
+        5 - Definir enemigos
 
-	6 - Definir Objetos							Alex
+        6 - Definir objetos
 
 
 #### Producción
