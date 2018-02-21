@@ -85,14 +85,14 @@ las mas guays
 el vaquero 
 
 ### Armas
-| imagen | Nombre  | descripcion|Daño|Cadencia|Recarga|Cargador|Alcance|
+| Imagen | Nombre  | Descripción|Daño|Cadencia|Recarga|Cargador|Alcance|
 |:-------|:--------|:-----------|:-------|:-------|:-------|:-------|:-------|
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
 
 ### Objetos
 #### Slots
-| imagen | Nombre del slot | descripcion|
+| Imagen | Nombre  | Descripción|
 |:-------|:--------|:-----------|
 | <img src="suace" width="100">   | nombre generico | descripcion generica|
 
@@ -100,7 +100,9 @@ el vaquero
 
 ### Enemigos
 #### Zombies
-feos, guapos no discriminamos, son todos bienvenidos.
+| Imagen | Nombre  | Descripción|Daño|Velocidad|Habilidad Especial|
+|:-------|:--------|:-----------|:-------|:-------|:-------|
+| <img src="suace" width="100">   | nombre generico | descripcion generica|
 
 ### Referencias
 - las que haiga
