@@ -87,7 +87,7 @@ el vaquero
 ### Armas
 |Nombre|Descripción|Daño|Cadencia|Recarga|Cargador|Alcance|
 |:--------|:-----------|:-------|:-------|:-------|:-------|:------|
-
+| Pistola| Arma mierder|20|0.7 dps|1.5 seg|10 balas|100 metros|
 
 
 ### Objetos
