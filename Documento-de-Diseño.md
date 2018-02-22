@@ -101,7 +101,7 @@ el vaquero
 #### Zombies
 | Imagen | Nombre  | Descripción|Daño|Vida|Velocidad|Habilidad Especial|
 |:-------|:--------|:-----------|:-------|:-------|:-------|:-------|
-| <img src="suace" width="100">   | nombre generico | descripcion generica|
+| <img src="suace" width="100">   | Normal | Zombie común el más abundante| 100 |100|100|No|
 
 
 ### Referencias
