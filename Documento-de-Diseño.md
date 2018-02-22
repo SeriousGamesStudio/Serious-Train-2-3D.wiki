@@ -102,6 +102,7 @@ el vaquero
 | Imagen | Nombre  | Descripción|Daño|Vida|Velocidad|Habilidad Especial|
 |:-------|:--------|:-----------|:-------|:-------|:-------|:-------|
 | <img src="suace" width="100">   | Normal | Zombie común el más abundante| 50 |100|100|No|
+| <img src="suace" width="100">   | Volador| Zombie que tiene alas y va mas rapido| 50 |80|150|No le afecta el terreno|
 
 
 ### Referencias
