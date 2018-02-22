@@ -94,7 +94,7 @@ el vaquero
 #### Slots
  | Nombre  | Descripción|Daño|Cargador|Alcance|
 |:--------|:-----------|:-------|:-------|:------|
-  | nombre generico | descripcion generica|
+  | nombre generico | descripcion genericajabygiufgah uwehufp jwdhuigfe iuewqbouq hquuihf uiqhfdpug|
 
 
 ### Enemigos
