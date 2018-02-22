@@ -32,7 +32,7 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 ### Mecánica
 - Cámara FPS.
 - Movimiento del jugador WASD.
-- Disparar y apuntar con el ratón.
+- Disparar y apuntar con el ratón (mira para ciertas armas).
 - Sprintar con el Shift.
 - Cambio de arma (2 en principio por nivel) con la rueda del ratón o Q.
 - Recarga (Cargador y munición que el jugador puede portar finita) con la R.
