@@ -1,4 +1,15 @@
 Aquí expondremos la arquitectura del proyecto cuando terminemos de definirla
+```
+esto es una guarrada
+graph TD
+Main.cpp-->|Crea instancia unica de|GameManager
+subgraph GameManager
+GameManager
+PS(Scene Stack)-->GameManager
+VG(Variables Globales)-->GameManager
+MEsc(Mapa De escenas)-->GameManager
+end
+```
 ...
 ...
 ...
