@@ -64,14 +64,14 @@
 ### Hitos:
 
 
-####Entrega Documentación: 
+#### Entrega Documentación: 
 - Documento de diseño, planificación, tareas, github
 
-####Entrega Hito 1:
+#### Entrega Hito 1:
 - Compilación de Ogre, cámara (personaje moviéndose y orientándose), plano, disparo.
 
-####Entrega Hito 2:
+#### Entrega Hito 2:
 - Nivel jugable, menús, enemigos
  
-####Entrega Hito final:
+#### Entrega Hito final:
  - Página web, juego donete, en steam, 15k descargas
