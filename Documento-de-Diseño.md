@@ -112,33 +112,33 @@ el vaquero
 
 	
 
-        1 - Estética de menús
+        1 - Estética de menús                                         Jose
 
-        2 - Estética del tren
+        2 - Estética del tren                                         Jose
 
         3 - Enemigos
 
-        4 - Personaje
+        4 - Personaje                                                 Jose
 
         5 - Armas                                                     Toscana
 
-        6 - Objetos
+        6 - Objetos                                                   Jose
 
         7 - Ambientación fuera del tren                               Alex, Toscana
 
 - En jugabilidad:
 
-        1 - Historia                                                  Toscana
+        1 - Historia                                                  Toscana y Jose
 
-        2 - Mapa                                                      Toscana
+        2 - Mapa                                                      Toscana y Jose
 
         3 - Niveles lineales y niveles especiales                     Alex
 
-        4 - Definir armas                                             
+        4 - Definir armas                                             Jose
 
         5 - Definir enemigos                                          Alex
 
-        6 - Definir objetos                                           Alex
+        6 - Definir objetos                                           Alex y Jose
 
 
 #### Producción
