@@ -1,5 +1,5 @@
 # Serious Games Studio
-
+![](https://i.imgur.com/8xSDGZh.png)
 ## Non Solum 2
   _now on 3D!_
 
