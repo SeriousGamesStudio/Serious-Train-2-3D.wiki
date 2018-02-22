@@ -18,6 +18,10 @@ Solo tiene 2 metodos para correr el juego y para pararlo
 Class Game
 {
   public:
+//constructora y destructora
+    Game();
+    ~Game();
+
 //iniciar juego
     bool start();
 
@@ -44,7 +48,7 @@ Class GameManager
 {
   public:
 //Constructora y destructora
-    GameManager();
+    GameManager(Game* g);
     ~GameManager();
 
 //Bucle Principal de juego
@@ -64,8 +68,46 @@ Class GameManager
     void changeScene(Scene* newScene);
     void popScene();
 
-//Obtener el puntero de juego
-    Game *getGame();
+  private:
+//puntero a juego
+    Game *game;
+
+//booleano de salida del bucle de juego
+    bool exit;
+
+//pila de escenas
+    stack<Scene*> scenes;
+
+//variables globales
+    GlobalVariables variablesGlobales;
+}
+```
+## ResourceManager
+ResourceManager es un singleton el cual se encarga de la gestion de recursos, es simplemente un container donde se almacenan todos los recursos y los puedes obtener.
+```
+Class ResourceManager
+{
+  public:
+//Constructora y destructora
+    GameManager(Game* g);
+    ~GameManager();
+
+//Bucle Principal de juego
+    void run();
+
+//Guardar el Juego
+    bool saveGame();
+
+//Cargar el Juego
+    bool loadSaveGame(string id);
+
+//Finalizar el bucle de juego
+    void endGame();
+
+//Gestion de la pila de escenas
+    void pushScene(Scene* newScene);
+    void changeScene(Scene* newScene);
+    void popScene();
 
   private:
 //puntero a juego
