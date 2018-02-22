@@ -87,14 +87,14 @@ el vaquero
 ### Armas
 |Nombre|Descripción|Daño|Cadencia|Recarga|Cargador|Alcance|
 |:--------|:-----------|:-------|:-------|:-------|:-------|:------|
-| Pistola| Arma mierder|20|0.7 dps|1.5 seg|10 balas|100 metros|
+| Pistola| Arma mierder|50|1 dps|1.5 seg|10 balas|100 metros|
 
 
 ### Objetos
 #### Slots
- | Nombre  | Descripción|Daño|Cargador|Alcance|
+ | Nombre  | Descripción|Daño|Cadencia|Alcance|
 |:--------|:-----------|:-------|:-------|:------|
-  | nombre generico | descripcion generica|
+  | Torreta| Torreta pesada automática, dispara no sabemos pande|50|1 dps|100 metros|
 
 
 ### Enemigos
