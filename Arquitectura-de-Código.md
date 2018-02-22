@@ -10,6 +10,32 @@ VG(Variables Globales)-->GameManager
 MEsc(Mapa De escenas)-->GameManager
 end
 ```
+# Definicion de Clases
+## GameManager
+GameManager es un singleton el cual se encarga de la gestion de escenas, gestion de las variables globales y de guardar la partida.
+La gestion de escenas se realiza mediante una pila mediante las operaciones basicas de la pila, y la gestion del guardado de juego.
+```
+Class GameManager
+{
+  public:
+    GameManager();
+    ~GameManager();
+    void run();
+    bool saveGame();
+    bool loadSaveGame(string id);
+    void endGame();
+    void pushScene(Scene* newScene);
+    void changeScene(Scene* newScene);
+    void popScene();
+    Game *getGame();
+
+  private:
+    Game *game;
+    bool exit;
+    stack<Scene*> scenes;
+    GlobalVariables variablesGlobales;
+}
+```
 ...
 ...
 ...
