@@ -108,7 +108,12 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
    3 - Nivel de túnel (te persiguen enemigos sólo desde atrás y disparas desde una ventanilla del último vagón, torreta?)
 
-   4 - Nivel con un vagón al aire libre.
+   4 - Nivel en el que se vaya cubriendo por tiempos las zonas izquierda o derecha del tren, de forma que solo tienes que defender una de las zonas a la vez, y por lo tanto han de venir más zombies.
+
+   5 - Nivel con poca visibilidad (niebla)
+
+
+ Nivel con un vagón al aire libre?
 
 ## Mapa
 
@@ -132,7 +137,14 @@ el vaquero
  | Nombre  | Descripción| Precio |Daño|Cadencia|Alcance|
 |:--------|:-----------|:-------|:-------|:------|:------|
   | Torreta| Torreta pesada automática, dispara no sabemos pande|1000 |50|1 dps|100 metros|
-
+|Lanzacohetes|
+|Fuego|
+|Láser|
+|Metralleta progresiva|
+|Aceite|
+|Escudo|
+|Congelador|
+|Lanzacerebros|
 
 ### Enemigos
 #### Zombies
