@@ -91,6 +91,18 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - Menú ganar 									
 - Menú perder      → imagen o animación rápida, preguntar si se reinicia o se vuelve al menú anterior	
 
+
+## Niveles
+
+ - Muchos niveles cortos (5 min aprox).
+ - Primer nivel tutorial para enseñar controles básicos.
+ - Menú mapa para acceder a los distintos niveles.
+ - Estética cambiante dependiendo de la historia que se va adecuando a los distintos niveles
+ - En cada nivel se va incrementando la dificultad con respecto al anterior (número de enemigos, número de recursos, tiempo del nivel, aparición de enemigos nuevos...)
+ - Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio.
+ - Niveles especiales: añadiendo nuevas mecánicas y objetivos (echar carbón en el tren para que avance, repararlo, vagón al aire libre...)
+
+
 ## Localidades
 las mas guays
 
