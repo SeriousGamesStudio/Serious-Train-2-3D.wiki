@@ -102,6 +102,11 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
  - Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio.
  - Niveles especiales: añadiendo nuevas mecánicas y objetivos (echar carbón en el tren para que avance, repararlo, vagón al aire libre...)
 
+## Mapa
+
+ - El mapa consta de una historia lineal compuesta por niveles "obligatorios" o lineales, que siguen una historia.
+ - Cada ciertos niveles, se van desbloqueando niveles especiales que son opcionales, contienen algo de historia pero no sigue la historia lineal, sólo se juegan para conseguir dinero y cambiar un poco el dinamismo.
+
 
 ## Localidades
 las mas guays
