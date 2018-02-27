@@ -124,16 +124,16 @@ las mas guays
 el vaquero 
 
 ### Armas
-|Nombre|Descripción|Daño|Cadencia|Recarga|Cargador|Alcance|
+|Nombre|Precio|Daño|Cadencia|Recarga|Cargador|Alcance|
 |:--------|:-----------|:-------|:-------|:-------|:-------|:------|
-| Pistola| Arma mierder|50|1 dps|1.5 seg|10 balas|100 metros|
+| Pistola| - |50|1 dps|1.5 seg|10 balas|100 metros|
 
 
 ### Objetos
 #### Slots
- | Nombre  | Descripción|Daño|Cadencia|Alcance|
-|:--------|:-----------|:-------|:-------|:------|
-  | Torreta| Torreta pesada automática, dispara no sabemos pande|50|1 dps|100 metros|
+ | Nombre  | Descripción| Precio |Daño|Cadencia|Alcance|
+|:--------|:-----------|:-------|:-------|:------|:------|
+  | Torreta| Torreta pesada automática, dispara no sabemos pande|1000 |50|1 dps|100 metros|
 
 
 ### Enemigos
