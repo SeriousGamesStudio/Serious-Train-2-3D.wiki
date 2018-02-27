@@ -44,6 +44,7 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 #### Teclas predeterminadas
  |Apuntar / control ratón en menús   |  Ratón| 
+|:-------|:--------|
  | Disparo                           |  Click Izquierdo |
  | Apuntar (ciertas armas)           |  Click Derecho |
  | Cambiar arma                      |  Rueda ratón / Q | 
