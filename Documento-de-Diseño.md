@@ -43,15 +43,15 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - Todos los controles los podrá cambiar el jugador en un menú por si desea otros.
 
 #### Teclas predeterminadas
- - Apuntar / control ratón en menús  →  Ratón
- - Disparo                           →  Click Izquierdo
- - Apuntar (ciertas armas)           →  Click Derecho
- - Cambiar arma                      →  Rueda ratón / Q 
- - Movimiento                        →  WASD
- - Sprintar                          →  Shift
- - Recagar                           →  R
- - Interacción                       →  E
- - Pausa                             →  ESC
+ |Apuntar / control ratón en menús   |  Ratón| 
+ | Disparo                           |  Click Izquierdo |
+ | Apuntar (ciertas armas)           |  Click Derecho |
+ | Cambiar arma                      |  Rueda ratón / Q | 
+ | Movimiento                        |  WASD |
+ | Sprintar                          |  Shift |
+ | Recagar                           |  R |
+ | Interacción                       |  E |
+ | Pausa                             |  ESC |
 
 
 ### Dinámica
