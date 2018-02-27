@@ -116,8 +116,6 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
  - Cada ciertos niveles, se van desbloqueando niveles especiales que son opcionales, contienen algo de historia pero no sigue la historia lineal, sólo se juegan para conseguir dinero y cambiar un poco el dinamismo.
 
 
-## Localidades
-las mas guays
 
 ## Personajes
 ### el prota
