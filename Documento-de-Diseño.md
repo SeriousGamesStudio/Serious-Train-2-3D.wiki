@@ -42,6 +42,17 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - ESC para pausar.
 - Todos los controles los podrá cambiar el jugador en un menú por si desea otros.
 
+#### Teclas predeterminadas
+ - Ratón --> apuntar / control ratón en menús
+ - Click izquierdo --> disparo 
+ - Click derecho --> Apuntar (ciertas armas)
+ - Rueda ratón / Q --> cambiar artma
+ - WASD --> movimiento
+ - Shift --> sprintar
+ - Recagar --> R
+ - Interacción --> E
+ - ESC --> pausa
+
 
 ### Dinámica
 - Matar zombies. Limpiar oleadas para proteger el tren.
