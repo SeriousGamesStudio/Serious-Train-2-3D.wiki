@@ -137,14 +137,14 @@ el vaquero
  | Nombre  | Descripción| Precio |Daño|Cadencia|Alcance|
 |:--------|:-----------|:-------|:-------|:------|:------|
   | Torreta| Torreta pesada automática, dispara no sabemos pande|1000 |50|1 dps|100 metros|
-|Lanzacohetes|
-|Fuego|
-|Láser|
-|Metralleta progresiva|
-|Aceite|
-|Escudo|
-|Congelador|
-|Lanzacerebros|
+|Lanzacohetes| Daño en un área grande, accionándose (o no) cada bastante tiempo|
+|Fuego| Mucho daño en un área muy pequeña y cercana al tren|
+|Láser| Poco daño constante en una dirección "infinita"|
+|Metralleta progresiva| Detecta un zombie y lo ataca hasta reventarle con daño progresivo|
+|Aceite| Echa cada cierto tiempo aceite caliente que daña a todos los zombies que estén atacando a ese lado|
+|Escudo| Con una cierta salud y un cierto rango, los zombies que lleguen hasta él han de romperlo si quieren atacar al tren|
+|Congelador| Congela o ralentiza|
+|Lanzacerebros| Lokura de jose, lanzar cerebros por el mapa para que los persigan|
 
 ### Enemigos
 #### Zombies
