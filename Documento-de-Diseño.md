@@ -101,9 +101,13 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
  - En cada nivel se va incrementando la dificultad con respecto al anterior (número de enemigos, número de recursos, tiempo del nivel, aparición de enemigos nuevos...)
  - Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio.
  - Niveles especiales: añadiendo nuevas mecánicas y objetivos 
+
    1 - Nivel de echar carbón al tren para que pueda avanzar.
+
    2 - Nivel que tenga poca salud pero haya posibilidad de repararlo.
+
    3 - Nivel de túnel (te persiguen enemigos sólo desde atrás y disparas desde una ventanilla del último vagón, torreta?)
+
    4 - Nivel con un vagón al aire libre.
 
 ## Mapa
