@@ -53,7 +53,7 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
  | Movimiento                        |  WASD |
  | Sprintar                          |  Shift |
  | Recagar                           |  R |
- | Interacción                       |  E |
+ | Interactuar                       |  E |
  | Pausa                             |  ESC |
 
 
