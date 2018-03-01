@@ -145,7 +145,6 @@ el vaquero
 |Empuñadura|-recoil horizontal|Metralleta, Rifle de asalto|
 |Culata|-recoil vertical|Escopeta, Rifle de asalto, Rifle de francotirador|
 |Bocachas|+daño)|Escopeta, Metralleta, Rifle de asalto, Rifle de francotirador|
-|Encaje|-tiempo colocación|Arma pesada|
 |Refrigeración|+vel enfriamiento|Arma pesada|
 
 
