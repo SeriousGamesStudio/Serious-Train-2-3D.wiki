@@ -129,12 +129,12 @@ el vaquero
 ### Armas (Con atributos base)
 |Nombre|Precio|Daño|Cadencia|Recarga|Cargador|Alcance|
 |:--------|:-----------|:-------|:-------|:-------|:-------|:------|
-| Pistola| - |50|0.3 seg|1.75 seg|12 balas|90 m|
-|Escopeta| - |10|1 seg|0.5/cartucho|4 cartuchos|20 m|
-|Metralleta| - |30|0.2 seg|2.3 seg|24|70m|
-|Rifle Asalto| - |40|0.3 seg|2.6 seg|30|120|
-|Rifle de francotirador| - |200|2 seg|3.6 seg|5|ilimitado|
-|Arma pesada| - |70|0.3|enfriamiento|240|150 m|
+| Pistola| - |50|0.5 seg|1.5 seg|10 balas|100 m|
+|Escopeta| - |100|0.8 seg|0.5/cartucho|4 cartuchos|20 m|
+|Metralleta| - |30|0.2 seg|2 seg|30|100 m|
+|Rifle Asalto| - |40|0.3 seg|2.5 seg|50|120 m|
+|Rifle de francotirador| - |200|2 seg|3.5 seg|5|ilimitado|
+|Arma pesada| - |30|0.2|enfriamiento|240|150 m|
 
 ### Accesorios
 |Nombre|Utilidad|Armas en las que se utiliza|
