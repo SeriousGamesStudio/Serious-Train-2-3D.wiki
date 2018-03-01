@@ -89,25 +89,11 @@ Class ResourceManager
 {
   public:
 //Constructora y destructora
-    GameManager(Game* g);
-    ~GameManager();
+    ResourceManager(Game* g);
+    ~ResourceManager();
 
-//Bucle Principal de juego
-    void run();
+    Resource* getResource(string id,string type);
 
-//Guardar el Juego
-    bool saveGame();
-
-//Cargar el Juego
-    bool loadSaveGame(string id);
-
-//Finalizar el bucle de juego
-    void endGame();
-
-//Gestion de la pila de escenas
-    void pushScene(Scene* newScene);
-    void changeScene(Scene* newScene);
-    void popScene();
 
   private:
 //puntero a juego
