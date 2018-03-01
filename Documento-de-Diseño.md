@@ -139,14 +139,14 @@ el vaquero
 ### Accesorios
 |Nombre|Utilidad|Armas en las que se utiliza|
 |:--------|:-----------|:-------|
-|Mira| (Punto rojo, 2x, 4x)| (ALL\Arma pesada)|
-|Cargador rápido| (+vel recarga) (ALL\Arma pesada)
-|Cargador extendido| (+munición/cargador)| (ALL\Arma pesada)
-|Empuñadura| (-recoil horizontal)| (Metralleta, Rifle de asalto)
-|Culata| (-recoil vertical)| (Escopeta, Rifle de asalto, Rifle de francotirador)
-|Bocachas| (+daño)| (Escopeta, Metralleta, Rifle de asalto, Rifle de francotirador)
-|Encaje| (-tiempo colocación)| (Arma pesada)
-|Refrigeración| (+vel enfriamiento)| (Arma pesada)
+|Mira|Punto rojo, 2x, 4x|ALL\Arma pesada|
+|Cargador rápido|+vel recarga|ALL\Arma pesada|
+|Cargador extendido|+munición/cargador|ALL\Arma pesada|
+|Empuñadura|-recoil horizontal|Metralleta, Rifle de asalto|
+|Culata|-recoil vertical| (Escopeta, Rifle de asalto, Rifle de francotirador|
+|Bocachas|+daño)|Escopeta, Metralleta, Rifle de asalto, Rifle de francotirador|
+|Encaje|-tiempo colocación|Arma pesada|
+|Refrigeración|+vel enfriamiento|Arma pesada|
 
 
 
