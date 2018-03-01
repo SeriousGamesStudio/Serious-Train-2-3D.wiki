@@ -136,10 +136,10 @@ el vaquero
 |Rifle de francotirador| - |200|2 seg|3.6 seg|5|ilimitado|
 |Arma pesada| - |70|0.3|enfriamiento|240|150 m|
 
-###Accesorios
+### Accesorios
 |Nombre|Utilidad|Armas en las que se utiliza|
 |:--------|:-----------|:-------|
-|Mira| (Punto rojo, 2x, 4x)
+|Mira| (Punto rojo, 2x, 4x)| (ALL\Arma pesada)|
 |Cargador rápido| (+vel recarga) (ALL\Arma pesada)
 |Cargador extendido| (+munición/cargador)| (ALL\Arma pesada)
 |Empuñadura| (-recoil horizontal)| (Metralleta, Rifle de asalto)
