@@ -130,6 +130,13 @@ el vaquero
 |Nombre|Precio|Daño|Cadencia|Recarga|Cargador|Alcance|
 |:--------|:-----------|:-------|:-------|:-------|:-------|:------|
 | Pistola| - |50|1 dps|1.5 seg|10 balas|100 metros|
+|Escopeta|||||||
+|Metralleta|||||||
+|Rifle Asalto|||||||
+|Rifle de francotirador|||||||
+|Arma pesada|||||||
+
+
 
 
 ### Objetos
