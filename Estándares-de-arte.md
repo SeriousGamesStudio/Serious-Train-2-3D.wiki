@@ -1,14 +1,16 @@
 # Bases
-### Estilo 
+### Estilo
 -Oscuro, tétrico, apagado y sombrío. 
 -Similar al COD: World at War Zombis.
-### Colores 
--Apagados, oscuros y secos
-### Formas 
--El tren, personaje y objetos tendrán formas firmes, estables y relativamente amigables.
+### Colores
+-Apagados, oscuros y secos.
+-Definir regla cromática, y gamma de colores.
+### Formas
+-El tren, personaje y objetos del tren tendrán formas firmes, estables y relativamente amigables.
 -Los zombis y enemigos tendrán formas bruscas, retorcidas, amorfas y repulsivas.
-### Movimiento 
+### Movimiento (Animaciones)
 -Zombies: brusco, con ticks violentos y amenazante.
--Personaje
--Objetos
+-Personaje: estable y firme.
+-Objetos del tren: 
 -Armas
+
