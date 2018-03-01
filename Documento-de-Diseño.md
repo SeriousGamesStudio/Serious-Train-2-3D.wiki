@@ -126,15 +126,27 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 ### el prota
 el vaquero 
 
-### Armas
+### Armas (Con atributos base)
 |Nombre|Precio|Daño|Cadencia|Recarga|Cargador|Alcance|
 |:--------|:-----------|:-------|:-------|:-------|:-------|:------|
-| Pistola| - |50|1 dps|1.5 seg|10 balas|100 metros|
-|Escopeta|||||||
-|Metralleta|||||||
-|Rifle Asalto|||||||
-|Rifle de francotirador|||||||
-|Arma pesada|||||||
+| Pistola| - |50|0.3 seg|1.75 seg|12 balas|90 m|
+|Escopeta| - |10|1 seg|0.5/cartucho|4 cartuchos|20 m|
+|Metralleta| - |30|0.2 seg|2.3 seg|24|70m|
+|Rifle Asalto| - |40|0.3 seg|2.6 seg|30|120|
+|Rifle de francotirador| - |200|2 seg|3.6 seg|5|ilimitado|
+|Arma pesada| - |70|0.3|enfriamiento|240|150 m|
+
+###Accesorios
+|Nombre|Utilidad|Armas en las que se utiliza|
+|:--------|:-----------|:-------|
+|Mira| (Punto rojo, 2x, 4x)
+|Cargador rápido| (+vel recarga) (ALL\Arma pesada)
+|Cargador extendido| (+munición/cargador)| (ALL\Arma pesada)
+|Empuñadura| (-recoil horizontal)| (Metralleta, Rifle de asalto)
+|Culata| (-recoil vertical)| (Escopeta, Rifle de asalto, Rifle de francotirador)
+|Bocachas| (+daño)| (Escopeta, Metralleta, Rifle de asalto, Rifle de francotirador)
+|Encaje| (-tiempo colocación)| (Arma pesada)
+|Refrigeración| (+vel enfriamiento)| (Arma pesada)
 
 
 
