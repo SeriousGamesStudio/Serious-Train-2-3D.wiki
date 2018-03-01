@@ -1,5 +1,6 @@
 # Bases
-- Estilo (oscuro, tétrico y tenebroso, similar al zombis del COD:World at War o Metro2033)
-- Colores (Apagados)
-- Formas ()
+- Estilo (Oscuro, tétrico, apagado y sombrío. Similar al COD: World at War Zombis)
+- Colores (Apagados, oscuros y secos)
+- Formas 
+--(Tanto el tren como el personaje y los objetos tendrán formas firmes, estables y relativamente amigables)
 - Estilo del movimiento (Animaciones de Zombies, Personaje, Objetos tren, Armas)
