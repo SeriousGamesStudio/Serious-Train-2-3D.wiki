@@ -31,7 +31,7 @@ Sumérgete de nuevo en el Ubi Trinus, lucha y sobrevive o toda la humanidad se e
 
 #### 1- Introducción (meter al jugador en la situación principal)
 
-- Te encuentras en la localidad de (nombre), donde llegó tu padre hace años atrás y dónde te has criado todo este tiempo. Has aprendido todas las habilidades y conocimientos que tu padre te ha podido transmitir, ahora eres propietario del Ubi Trinus. Tu primera misión encomendada por el (alcalde/comandante/general) es sencilla: tienes que llevar una serie de provisiones a la localidad más cercana llamada (nombre). Además, lleva un par de días sin tener comunicación y has de llevarles instrumental para arreglar la transmisión por radio. No debería tener mucha complicación ya que se encuentra muy próxima. Pero no vas a estar solo.
+- Te encuentras en la localidad de (nombre), donde llegó tu padre hace años atrás y dónde te has criado todo este tiempo. Has aprendido todas las habilidades y conocimientos que tu padre te ha podido transmitir, ahora eres propietario del Ubi Trinus. Tu primera misión encomendada por el (alcalde/comandante/general) es sencilla: tienes que llevar una serie de provisiones a la localidad más cercana llamada (nombre2). Además, lleva un par de días sin tener comunicación y has de llevarles instrumental para arreglar la transmisión por radio. No debería tener mucha complicación ya que se encuentra muy próxima. Pero no vas a estar solo.
 
 #### 2 - Primer problema 
 
