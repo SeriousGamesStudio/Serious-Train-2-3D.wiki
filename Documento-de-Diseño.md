@@ -53,6 +53,8 @@ Sumérgete de nuevo en el Ubi Trinus, lucha y sobrevive o toda la humanidad se e
 
 - Tu comandante te confirma que debes ir al punto del mapa desde donde proceden las interferencias, pero está demasiado lejos, has de ir parando en las distintas localidades para repostar y, de paso, informar y llevar provisiones a las distintas localidades entre medias. Has cargado el Ubi Trinus hasta arriba de provisiones, a parte de sobrevivir has de encargarte de que lleguen las máximas posibles. Ésta va a ser tu misión prioritaria por un buen tiempo.
 
+![](https://i.imgur.com/HExE5tL.png)
+
 ## 5 Primeros minutos del Juego
 Los mejores 5 minutos de tu vida
 
