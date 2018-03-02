@@ -47,7 +47,7 @@ Sumérgete de nuevo en el Ubi Trinus, lucha y sobrevive o toda la humanidad se e
 
 #### 4 Especial - El almacén
 
-- A punto de partir hacia tu localidad de nuevo, se te acerca un técnico encargado del soporte de la base de comunicación y te dice que, efectivamente, no hay forma de informar a las localidades más allá de las colindantes por radio, debido a las interferencias. Pero dado que la situación es crítica, debería de darse la comunicación a todas las posibles. Cerca de esa localidad hay un almacén apartado donde se guarda un parato prolongador de señal que podría dar la información en un radio un poco más grande que el actual. El problema es que el único modo de acceder a él es por una vieja via de tren no conectada con las demás, y se ha de viajar con un tren especial. Te arriesgas a aceptar la misión?
+- A punto de partir hacia tu localidad de nuevo, se te acerca un técnico encargado del soporte de la base de comunicación y te dice que, efectivamente, no hay forma de informar a las localidades más allá de las colindantes por radio, debido a las interferencias. Pero dado que la situación es crítica, debería de darse la comunicación a todas las posibles. Cerca de esa localidad hay un almacén apartado donde se guarda un aparato prolongador de señal que podría dar la información en un radio un poco más grande que el actual. El problema es que el único modo de acceder a él es por una vieja vía de tren no conectada con las demás, y se ha de viajar con un tren especial. Te arriesgas a aceptar la misión?
 
 #### 5 - Comienzo de la misión tocha
 
