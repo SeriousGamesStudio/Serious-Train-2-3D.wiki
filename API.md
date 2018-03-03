@@ -35,4 +35,5 @@ Aquí se expone la API de los diferentes objetos con parámetros y descripción 
 - disable(): deshabilita el componente.
 - getEntity(): devuelve un puntero a la entidad propietaria del componente.
 - protected sendMsg(Ms):envía mensajes a los destinatarios apropiados.
-
+##### ObjectsFactory
+- create(ObjectType, vector<void*>): crea y devuelve un puntero a una entidad pasada por parámetro.
