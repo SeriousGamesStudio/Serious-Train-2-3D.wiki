@@ -1,0 +1,42 @@
+Para la comunicación entre componentes utilizaremos paso de mensajes.
+# Módulos de información
+
+Entre ellos podemos diferenciar entre los **mensajes** y las **notificaciones**:
+### Mensaje: 
+Es un objeto de tipo _Msg_ el cual consta de los sioguientes campos:
+- Id: es de tipo enum class MsgId, (el cuál internamente es un unsigned int).
+- sender: es el identificador de la entidad que ha generado el mensaje.
+- receiver: es el identificador de la entidad a la que va dirigida el mensaje.
+- info: es un puntero (void*) el cual apunta a información adicional.  
+  
+       
+En función del valor de _receiver_ podemos los siguientes casos de comunicación:
+- _self_ (0xffffff): el mensaje va dirigido a la misma entidad que la ha producido, por lo cual se manda directamente a la cola de mensajes de la entidad.
+- _broadcast_ (0x000000): el mensaje no tiene un receptor concreto, por lo que es enviado a todas las entidades suscritas a ese mensaje.
+- _to other_: cualquier otro valor implicará que ese mensaje es enviado a la entidad portadora de ese id a través de escena.
+
+El responsabilidad del receptor hacer casting de el puntero _info_ al tipo de struct que sea necesario para savar la información del mensaje.
+
+### Notificación:
+No utiliza mensajes, el generador de la notificación llama directamente a los componentes suscritos a la notificación.
+La información ya va formateada en los parámetros de la función que sea llamada.  
+  
+***
+Idealmente los mensajes están pensados para la comunicación entre la entidad y ella misma u otras entidades, mientras que las notificaciones tienen el propósito de comunicar componentes concretos con los _"Managers"_ de los que dependan.
+
+# Servicio de mensajería
+## Envío de mensajes
+El servicio de mensajería se puede descomponer en dos módulos:
+- **Cola de Mensajes**: Es quien se encarga de almacenar los mensajes. Para que funcione con seguridad se descompone a su vez en dos submódulos:
+    - **messages**: es la cola principal de mensajes. Guarda todos los mensajes producidos durante un tick de juego.
+    - **buffer**: es un vector secundario, su función es almacenar los mensajes que lleguen a la entidad(o escena) mientras se está vaciando la cola principal. De esta forma evitamos ciclos.
+- **Tabla de listeners**:
+Se trata de un map donde la clave es un MsgId y el valor es un vector de listeners. Los listener son componentes los cuales se han suscrito a ese tipo de mensaje.
+***
+**¿Cómo funciona el sistema?**
+- El sistema dota de una interfaz para poder recibir mensajes, los cuales se introducen en la cola de mensajes correspondiente.
+- El sistema dota de una interfaz para que los componentes se puedan suscribir o desuscribir a un tipo de mensaje.
+- **Entrega de mensajes**: primero se comprueban si hay mensajes en el buffer, de ser así se vacían a la cola principal. A continuación se empieza a recorrer la cola de mensajes, enviando a todos los componentes suscritos al tipo de mensaje el mensaje en cuestión. Cuando se termine la cola debería haber quedado vacía.
+## Recepción de mensajes
+La recepción de mensajes se hace centralizada un mismo método "`listen(Msg& msg)`" el cual debe ser obligatoriamente implementado por el componente en cuestión. Este método se debe encargar de reconocer el tipo de mensaje (mediante un switch) y saber qué hacer con él.  
+Es reponsabilidad del componente de darse de alta a los mensajes que le interesen en el método "`start()`" así como de rellenar completamente el método `listen(msg)` con todos los mensajes a los que está o estará suscrito durante su ciclo de vida
