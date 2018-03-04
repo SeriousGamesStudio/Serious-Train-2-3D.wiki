@@ -5,8 +5,8 @@ Aquí se expone la API de los diferentes objetos con parámetros y descripción 
 #### GameManager
 - **init**(): Inicializa todas la variables, así como la primera escena.
 - **tick**(): Es llamado por Game. Transmite el tick de juego a la escena activa.
-- **pushScene**(Scene*): cambia la escena actual a la pasado por parámetro, guardando la anterior-
-- **popScene**(): destrue la escena actual.
+- **pushScene**(Scene*): cambia la escena actual a la pasada por parámetro, guardando la anterior.
+- **popScene**(): destruye la escena actual.
 - **changeScene**(Scene*): reemplaza la escena actual por la pasado por parámetro.
 #### Scene
 - **tick**(): es llamado por el GameManger cada tick del juego y se encarga de llamar el tick() de cada entidad de la escena.
