@@ -1,6 +1,6 @@
 Aquí expondremos la arquitectura del proyecto cuando terminemos de definirla
 
-![](https://i.imgur.com/gJJ5uLV.png)
+![](./images/Arquitectura.png)
 
 # Definicion de Clases
 ## Game
