@@ -3,7 +3,7 @@ Para la comunicación entre componentes utilizaremos paso de mensajes.
 
 Entre ellos podemos diferenciar entre los **mensajes** y las **notificaciones**:
 ### Mensaje: 
-Es un objeto de tipo _Msg_ el cual consta de los sioguientes campos:
+Es un objeto de tipo _Msg_ el cual consta de los siguientes campos:
 - Id: es de tipo enum class MsgId, (el cuál internamente es un unsigned int).
 - sender: es el identificador de la entidad que ha generado el mensaje.
 - receiver: es el identificador de la entidad a la que va dirigida el mensaje.
