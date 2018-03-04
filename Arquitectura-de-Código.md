@@ -24,5 +24,5 @@ Es un singleton que se encarga de gestionar todo input generado por el usuario. 
 ...
 ...
 - Paradigma: Vamos a utilizar una arquitectura basada en componentes y paso de mensajes
-- [API por Objetos]()
+- [API por Objetos](https://github.com/SeriousGamesStudio/Serious-Train-2-3D/wiki/API)
 - [Descriptión de Objetos](https://github.com/SeriousGamesStudio/Serious-Train-2-3D/wiki/Objetos)
