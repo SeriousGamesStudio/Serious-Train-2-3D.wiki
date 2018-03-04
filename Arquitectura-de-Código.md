@@ -1,14 +1,7 @@
 Aquí expondremos la arquitectura del proyecto cuando terminemos de definirla
-```
-graph TD
-Main.cpp-->|Crea instancia unica de|GameManager
-subgraph GameManager
-GameManager
-PS(Scene Stack)-->GameManager
-VG(Variables Globales)-->GameManager
-MEsc(Mapa De escenas)-->GameManager
-end
-```
+
+![](https://i.imgur.com/gJJ5uLV.png)
+
 # Definicion de Clases
 ## Game
 Game es un singleton el cual está compuesto de Managers en los que delega cada una de las funciones de la aplicación. Posee el bucle principal de la aplicación.
