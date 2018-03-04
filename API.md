@@ -18,7 +18,7 @@ Aquí se expone la API de los diferentes objetos con parámetros y descripción 
 - **getIdOf**(string): devuelve el identificador de la entidad con ese nombre.
 - **getComponentOf**<T>(EntityId || string): devuelve el componente de tipo T de la entidad identificada por parámetro.
 #### Entity
-- **tick**(): es llamado por la escena a la que pertenece cada tick del juego. Llama al Update and Late Update de cada componente que lo componga
+- **tick**(): es llamado por la escena a la que pertenece cada tick del juego. Llama al Update and Late Update de cada componente que lo componga.
 - **addComponent**(Component*): añade un componente al vector de componentes.
 - **reciveMsg**(Msg): añade el mensaje a la cola de mensajes de la entidad.
 - **getId**():devuelve el identificador de la entidad.
