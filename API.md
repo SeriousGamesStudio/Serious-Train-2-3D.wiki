@@ -1,7 +1,7 @@
 Aquí se expone la API de los diferentes objetos con parámetros y descripción de funcionalidad si es necesario
 #### Game
 - **start**(): Inicia el juego. Devuelve false si ha habido un error.
-- **stop**(): Termina libera los recursos utilizados y termina la ejecución de la aplicación.
+- **stop**(): libera los recursos utilizados y termina la ejecución de la aplicación.
 #### GameManager
 - **init**(): Inicializa todas la variables, así como la primera escena.
 - **tick**(): Es llamado por Game. Transmite el tick de juego a la escena activa.
