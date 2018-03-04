@@ -15,7 +15,7 @@ En función del valor de _receiver_ podemos los siguientes casos de comunicació
 - _broadcast_ (0x000000): el mensaje no tiene un receptor concreto, por lo que es enviado a todas las entidades suscritas a ese mensaje.
 - _to other_: cualquier otro valor implicará que ese mensaje es enviado a la entidad portadora de ese id a través de escena.
 
-El responsabilidad del receptor hacer casting de el puntero _info_ al tipo de struct que sea necesario para savar la información del mensaje.
+La responsabilidad del receptor hacer casting de el puntero _info_ al tipo de struct que sea necesario para savar la información del mensaje.
 
 ### Notificación:
 No utiliza mensajes, el generador de la notificación llama directamente a los componentes suscritos a la notificación.
