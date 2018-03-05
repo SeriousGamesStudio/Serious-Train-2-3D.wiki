@@ -2,6 +2,27 @@
 ### Planificación
 #### Pre-producción
 
+Disparo
+Movimiento
+Camara
+Enemigos
+Armas
+Menús
+Lectura ficheros
+Mapa, leer mapa de fichero
+Animaciones de entidades
+Colisiones
+Menús interactuables (tienda, garaje, mapa, menú principal)
+HUD
+Guardado y cargado de datos
+Música y sonidos (SFX)
+Modelados
+IA enemigos
+Nivelado y jugabilidad
+Visual effects
+Lectura input
+
+
  Asignaciones:
 - En arte:
 
