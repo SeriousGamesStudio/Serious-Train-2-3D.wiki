@@ -1,7 +1,7 @@
 Aquí expondremos la arquitectura del proyecto cuando terminemos de definirla
 
 ![](./images/Arquitectura.png)
-
+_Para ver mejor la imagen recomendamos: click derecho sobre la imagen/ abrir en pestaña nueva..._
 # Definicion de Clases
 ## Game
 Game es un singleton el cual está compuesto de Managers en los que delega cada una de las funciones de la aplicación. Posee el bucle principal de la aplicación.
