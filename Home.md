@@ -1,4 +1,4 @@
-Vienbenido a la wiki de del juego haora con un 50 % menos de faltas de ortografia
+Vienbenido a la güiqui del juego haora con un 50 % menos de faltas de hortografia
 ## Indice
 - [GDD](https://github.com/SeriousGamesStudio/Serious-Train-2-3D/wiki/Documento-de-Dise%C3%B1o)
 - [Planificación](https://github.com/SeriousGamesStudio/Serious-Train-2-3D/wiki/Planificaci%C3%B3n)
