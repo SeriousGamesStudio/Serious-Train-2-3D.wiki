@@ -99,6 +99,22 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - Trayecto del tren →  km recorridos/ km totales y porcentaje.    
 - Administrar la munición.
 
+#### GUI 
+
+![](./images/GUI.png)
+
+
+  En pantalla se muestran los siguientes elementos:
+
+ - Vida del tren (porcentaje?)
+
+ - Representación del tren para mostrar los vagones que estén siendo dañados
+
+ - Arma actual y munición (imagen simple)
+
+ - Trayecto actual del tren en kilómetros (posibilidad de cambio a punto de destino si hubiera curvas)
+
+
 ### Estética
 
 - 3 vagones + locomotora.								
