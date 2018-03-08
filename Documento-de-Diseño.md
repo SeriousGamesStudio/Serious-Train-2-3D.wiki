@@ -101,7 +101,7 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 #### GUI 
 
-![](./images/GUI.png)
+![](./images/GUI.PNG)
 
 
   En pantalla se muestran los siguientes elementos:
