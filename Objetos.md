@@ -12,6 +12,7 @@ Objeto con el que se identifica el jugador
 - PlayerControler (detecta cualquier acción con el input)
 - Weapon
 
+****
 ### Zombie / Enemy
 Objeto que bla bla bla
 #### Componentes:
@@ -23,6 +24,7 @@ Objeto que bla bla bla
 - IA 
 - trackPlayer??
 
+****
 ### Button
 Objeto tope de molongui
 #### Componentes:
@@ -31,6 +33,7 @@ Objeto tope de molongui
 - TextRenderer
 - Function (función a la que llama al clickearse)
 
+****
 ### GameWeapon
 Arma en el Gameplay
 #### Componentes:
@@ -38,6 +41,7 @@ Arma en el Gameplay
 - MeshRenderer
 - Function (componente característico)
 
+****
 ### StaticObject
 Todo objeto estático de la escena
 #### Componentes:
@@ -45,6 +49,7 @@ Todo objeto estático de la escena
 - MeshRenderer
 - Transform
 
+****
 ### MarketItem
 Tanto armas como objetos para los slots, que estén representados en la tienda y/o garaje
 #### Componentes:
@@ -53,6 +58,7 @@ Tanto armas como objetos para los slots, que estén representados en la tienda y
 - Price
 - Active (muestra si está activo o no)
 
+****
 ### Trigger
 Objeto invisible que utilizamos para que se produzcan eventos al entrar en contacto con él
 #### Componentes:
@@ -60,6 +66,7 @@ Objeto invisible que utilizamos para que se produzcan eventos al entrar en conta
  - BoxCollider
  - Function
 
+****
 ### Sprite
 Objeto que sólo necesitemos en 2D a parte de Buttons y objetos de tienda (GUI, fondo menús, puntero, texto...)
 #### Componentes:
