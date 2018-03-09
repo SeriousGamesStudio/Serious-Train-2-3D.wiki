@@ -71,8 +71,7 @@ Objeto invisible que utilizamos para que se produzcan eventos al entrar en conta
 Objeto que sólo necesitemos en 2D a parte de Buttons y objetos de tienda (GUI, fondo menús, puntero, texto...)
 #### Componentes:
  - Transform
- - SpriteRenderer
- - Update??
+ - SpriteRenderer (Update)
 
 # Components
 ### Render
