@@ -130,23 +130,23 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 ## Niveles
 
-• Gran cantidad de niveles cortos (5 min aproximadamente). 
-• Primer nivel tutorial para enseñar controles básicos. 
-• Menú mapa para acceder a los distintos niveles. 
-• Estética cambiante dependiendo de la historia que se va adecuando a los distintos niveles. 
-• En cada nivel se va incrementando la dificultad con respecto al anterior (número de enemigos, número de recursos, tiempo del nivel, aparición de enemigos nuevos...). 
-• Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio con las mercancías. 
-• Niveles especiales (añadiendo nuevas mecánicas y objetivos): 
-    1 - Nivel de echar carbón al tren para que pueda avanzar y variar la velocidad en consecuencia. 
-    2 - Nivel que tenga poca salud, pero haya posibilidad de ir reparándolo. 
+• Gran cantidad de niveles cortos (5 min aproximadamente).
+• Primer nivel tutorial para enseñar controles básicos.
+• Menú mapa para acceder a los distintos niveles.
+• Estética cambiante dependiendo de la historia que se va adecuando a los distintos niveles.
+• En cada nivel se va incrementando la dificultad con respecto al anterior (número de enemigos, número de recursos, tiempo del nivel, aparición de enemigos nuevos...).
+• Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio con las mercancías.
+• Niveles especiales (añadiendo nuevas mecánicas y objetivos):
+    1 - Nivel de echar carbón al tren para que pueda avanzar y variar la velocidad en consecuencia.
+    2 - Nivel que tenga poca salud, pero haya posibilidad de ir reparándolo.
     3 - Nivel de túnel (te persiguen enemigos sólo desde atrás y disparas desde una ventanilla del último vagón, torreta).
     4 - Nivel en el que se vaya cubriendo por tiempos las zonas izquierda o derecha del tren, de forma que solo tienes que 
-    defender una de las zonas a la vez, y por lo tanto han de venir más zombies. 
+    defender una de las zonas a la vez, y por lo tanto han de venir más zombies.
     5 - Nivel con poca visibilidad (niebla).
 
 ## Mapa
 
-• El mapa consta de una historia lineal compuesta por niveles "obligatorios" o lineales, que siguen una historia. 
+• El mapa consta de una historia lineal compuesta por niveles "obligatorios" o lineales, que siguen una historia.
 • Cada cierto nivel, se van desbloqueando niveles especiales que son opcionales y contienen algo de historia, pero no sigue la historia lineal, sólo se juegan para conseguir dinero y cambiar un poco el dinamismo.
 
 ## Personajes
