@@ -55,16 +55,16 @@ Como no provocaban nada extraño, más que la presencia, no le dieron importanci
 Para poder explicar correctamente este apartado del juego, vamos a dividirlo en varios aspectos:
 
 ### Mecánica
-• Cámara en primera persona.
-• Movimiento del jugador WASD. 
-• Disparar y apuntar con el ratón (mira para ciertas armas).
-• Sprintar con el Shift. • Cambio de arma (2 en principio por nivel) con la rueda del ratón o Q.
-• Recarga (Cargador y munición que el jugador puede portar finita) con la R.
-• Munición infinita en una parte designada del tren para rellenar los cargadores.
-• Defensas automáticas del tren, colocadas antes del nivel (objetos de slots).
-• Otras interacciones en niveles especiales (echar carbón, reparar...)
-• ESC para pausar.
-• Todos los controles los podrá cambiar el jugador en un menú por si desea otros.
+- Cámara en primera persona.
+- Movimiento del jugador WASD. 
+- Disparar y apuntar con el ratón (mira para ciertas armas).
+- Sprintar con el Shift. • Cambio de arma (2 en principio por nivel) con la rueda del ratón o Q.
+- Recarga (Cargador y munición que el jugador puede portar finita) con la R.
+- Munición infinita en una parte designada del tren para rellenar los cargadores.
+- Defensas automáticas del tren, colocadas antes del nivel (objetos de slots).
+- Otras interacciones en niveles especiales (echar carbón, reparar...)
+- ESC para pausar.
+- Todos los controles los podrá cambiar el jugador en un menú por si desea otros.
 
 #### Teclas predeterminadas
 
@@ -82,13 +82,13 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 
 ### Dinámica
-• Matar zombies y así limpiar oleadas para proteger el tren.
-• Los zombies destruyen mercancía cuando atacan el tren.
-• Se proporcionará, más o menos, recompensas al final del nivel en función de las mercancías que consigas salvar entre trayectos.
-• Con las recompensas se pueden comprar armas diferentes, mejoras y defensas automáticas para el tren y sus respectivas mejoras.
-• Radar y esquema del tren que muestre el vagón que está siendo atacado (alarma).
-• GUI con la vida del tren (cambia de color), progreso en el nivel actual (trayecto del tren → km recorridos/ km totales y porcentaje), arma actual y munición.
-• Administrar la munición. 
+- Matar zombies y así limpiar oleadas para proteger el tren.
+- Los zombies destruyen mercancía cuando atacan el tren.
+- Se proporcionará, más o menos, recompensas al final del nivel en función de las mercancías que consigas salvar entre trayectos.
+- Con las recompensas se pueden comprar armas diferentes, mejoras y defensas automáticas para el tren y sus respectivas mejoras.
+- Radar y esquema del tren que muestre el vagón que está siendo atacado (alarma).
+- GUI con la vida del tren (cambia de color), progreso en el nivel actual (trayecto del tren → km recorridos/ km totales y porcentaje), arma actual y munición.
+- Administrar la munición. 
 
 #### GUI 
 
@@ -108,24 +108,24 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 ### Estética
 
-• 3 vagones + locomotora.
-• 2 ventanas por vagón.
-• Estética del tren: cubierto todo. 
-• Romper cristales (plus). 
-• Ciertos niveles que haya mucha oscuridad y casi no veas niebla, … (efectos atmosféricos). 
-• Estética general apagada sombría.
+- 3 vagones + locomotora.
+- 2 ventanas por vagón.
+ Estética del tren: cubierto todo. 
+- Romper cristales (plus). 
+- Ciertos niveles que haya mucha oscuridad y casi no veas niebla, … (efectos atmosféricos). 
+- Estética general apagada sombría.
 
 
 ## Menús
 
-• Menú pausa → continuar, salir, reiniciar nivel, controles, sonido. 
-• Menú inicio → simple, modo historia, controles, cambio idioma. 
-• Menú historia → para mostrar la historia, se puede saltar. 
-• Menú controles → controles que se puedan cambiar. 
-• Menú taller → antes de comenzar cada nivel, seleccionar las dos armas y los objetos para los slots en el tren. Tres apartados: tren, tienda (comprar) y mapa. 
-• Menú mapa → entre ciudades, historia lineal y posibilidad de hacer viajes libres (misiones especiales) para conseguir dinero. Los niveles van a ser muchos y cortos. 
-• Menú ganar → Avanzar historia, recompensas. 
-• Menú perder → imagen o animación rápida, preguntar si se reinicia o se vuelve al menú anterior.
+- Menú pausa → continuar, salir, reiniciar nivel, controles, sonido. 
+- Menú inicio → simple, modo historia, controles, cambio idioma. 
+- Menú historia → para mostrar la historia, se puede saltar. 
+- Menú controles → controles que se puedan cambiar. 
+- Menú taller → antes de comenzar cada nivel, seleccionar las dos armas y los objetos para los slots en el tren. Tres apartados: tren, tienda (comprar) y mapa. 
+- Menú mapa → entre ciudades, historia lineal y posibilidad de hacer viajes libres (misiones especiales) para conseguir dinero. Los niveles van a ser muchos y cortos. 
+- Menú ganar → Avanzar historia, recompensas. 
+- Menú perder → imagen o animación rápida, preguntar si se reinicia o se vuelve al menú anterior.
 
 
 ## Niveles
@@ -137,17 +137,17 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - En cada nivel se va incrementando la dificultad con respecto al anterior (número de enemigos, número de recursos, tiempo del nivel, aparición de enemigos nuevos...).
 - Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio con las mercancías.
 - Niveles especiales (añadiendo nuevas mecánicas y objetivos):
-    1 - Nivel de echar carbón al tren para que pueda avanzar y variar la velocidad en consecuencia.
-    2 - Nivel que tenga poca salud, pero haya posibilidad de ir reparándolo.
-    3 - Nivel de túnel (te persiguen enemigos sólo desde atrás y disparas desde una ventanilla del último vagón, torreta).
-    4 - Nivel en el que se vaya cubriendo por tiempos las zonas izquierda o derecha del tren, de forma que solo tienes que 
+    1- Nivel de echar carbón al tren para que pueda avanzar y variar la velocidad en consecuencia.
+    2- Nivel que tenga poca salud, pero haya posibilidad de ir reparándolo.
+    3- Nivel de túnel (te persiguen enemigos sólo desde atrás y disparas desde una ventanilla del último vagón, torreta).
+    4- Nivel en el que se vaya cubriendo por tiempos las zonas izquierda o derecha del tren, de forma que solo tienes que 
     defender una de las zonas a la vez, y por lo tanto han de venir más zombies.
-    5 - Nivel con poca visibilidad (niebla).
+    5- Nivel con poca visibilidad (niebla).
 
 ## Mapa
 
-• El mapa consta de una historia lineal compuesta por niveles "obligatorios" o lineales, que siguen una historia.
-• Cada cierto nivel, se van desbloqueando niveles especiales que son opcionales y contienen algo de historia, pero no sigue la historia lineal, sólo se juegan para conseguir dinero y cambiar un poco el dinamismo.
+- El mapa consta de una historia lineal compuesta por niveles "obligatorios" o lineales, que siguen una historia.
+- Cada cierto nivel, se van desbloqueando niveles especiales que son opcionales y contienen algo de historia, pero no sigue la historia lineal, sólo se juegan para conseguir dinero y cambiar un poco el dinamismo.
 
 ## Personajes
 ### El protagonista
