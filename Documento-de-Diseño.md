@@ -138,16 +138,17 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 - Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio con las mercancías.
 - Niveles especiales (añadiendo nuevas mecánicas y objetivos):
 
-    1- Nivel de echar carbón al tren para que pueda avanzar y variar la velocidad en consecuencia.
+       1- Nivel de echar carbón al tren para que pueda avanzar y variar la velocidad en consecuencia.
 
-    2- Nivel que tenga poca salud, pero haya posibilidad de ir reparándolo.
+       2- Nivel que tenga poca salud, pero haya posibilidad de ir reparándolo.
 
-    3- Nivel de túnel (te persiguen enemigos sólo desde atrás y disparas desde una ventanilla del último vagón, torreta).
+       3- Nivel de túnel (te persiguen enemigos sólo desde atrás y disparas desde una ventanilla del último vagón, 
+       torreta).
 
-    4- Nivel en el que se vaya cubriendo por tiempos las zonas izquierda o derecha del tren, de forma que solo tienes que 
-    defender una de las zonas a la vez, y por lo tanto han de venir más zombies.
+       4- Nivel en el que se vaya cubriendo por tiempos las zonas izquierda o derecha del tren, de forma que solo tienes 
+       que defender una de las zonas a la vez, y por lo tanto han de venir más zombies.
 
-    5- Nivel con poca visibilidad (niebla).
+       5- Nivel con poca visibilidad (niebla).
 
 
 ## Mapa
