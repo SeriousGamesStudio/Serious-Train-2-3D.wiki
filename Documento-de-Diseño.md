@@ -194,6 +194,7 @@ Modelos todavía a elegir con la historia del personaje ya dicha arriba y con la
 |Escudo| Con una cierta salud y un cierto rango, los zombies que lleguen hasta él han de romperlo si quieren atacar al tren.|
 |Congelador| Ralentiza.|
 |Lanzacerebros| Lanza cerebros por el mapa para que los persigan.|
+|Motosierra| Va de lado a lado cortando y quitando vida a los enemigos|
 
 ### Enemigos
 #### Zombies
