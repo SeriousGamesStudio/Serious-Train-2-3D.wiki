@@ -130,13 +130,13 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 ## Niveles
 
-• Gran cantidad de niveles cortos (5 min aproximadamente).
-• Primer nivel tutorial para enseñar controles básicos.
-• Menú mapa para acceder a los distintos niveles.
-• Estética cambiante dependiendo de la historia que se va adecuando a los distintos niveles.
-• En cada nivel se va incrementando la dificultad con respecto al anterior (número de enemigos, número de recursos, tiempo del nivel, aparición de enemigos nuevos...).
-• Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio con las mercancías.
-• Niveles especiales (añadiendo nuevas mecánicas y objetivos):
+- Gran cantidad de niveles cortos (5 min aproximadamente).
+- Primer nivel tutorial para enseñar controles básicos.
+- Menú mapa para acceder a los distintos niveles.
+- Estética cambiante dependiendo de la historia que se va adecuando a los distintos niveles.
+- En cada nivel se va incrementando la dificultad con respecto al anterior (número de enemigos, número de recursos, tiempo del nivel, aparición de enemigos nuevos...).
+- Objetivo principal de los niveles: sobrevivir, aniquilar a todos los enemigos y tratar de que dañen lo menos posible al tren para ganar más beneficio con las mercancías.
+- Niveles especiales (añadiendo nuevas mecánicas y objetivos):
     1 - Nivel de echar carbón al tren para que pueda avanzar y variar la velocidad en consecuencia.
     2 - Nivel que tenga poca salud, pero haya posibilidad de ir reparándolo.
     3 - Nivel de túnel (te persiguen enemigos sólo desde atrás y disparas desde una ventanilla del último vagón, torreta).
