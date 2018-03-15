@@ -1,4 +1,4 @@
-#API
+# API
 Aquí se expone la API de los diferentes objetos con parámetros y descripción de funcionalidad si es necesario
 ## Game
 - **start**(): Inicia el juego. Devuelve false si ha habido un error.
