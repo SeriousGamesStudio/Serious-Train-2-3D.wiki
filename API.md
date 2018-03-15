@@ -1,14 +1,59 @@
+#API
 Aquí se expone la API de los diferentes objetos con parámetros y descripción de funcionalidad si es necesario
-#### Game
+## Game
 - **start**(): Inicia el juego. Devuelve false si ha habido un error.
 - **stop**(): libera los recursos utilizados y termina la ejecución de la aplicación.
-#### GameManager
+## GameManager
 - **init**(): Inicializa todas la variables, así como la primera escena.
 - **tick**(): Es llamado por Game. Transmite el tick de juego a la escena activa.
 - **pushScene**(Scene*): cambia la escena actual a la pasada por parámetro, guardando la anterior.
 - **popScene**(): destruye la escena actual.
 - **changeScene**(Scene*): reemplaza la escena actual por la pasado por parámetro.
-#### Scene
+
+## InputManager
+- **initInputManager**(): **Inicializa** todas las cosas necesarias para detectar ratón y teclado, **devuelve un booleano** si ha tenido **exito**.
+- **update**(): Es llamado por Game. **Actualiza** la situacion del teclado y del ratón.
+- **addKeyListener**(OIS::KeyListener *keyListener, const std::string& instanceName): **añade** un **listener de teclado**, en el cual puedes poner un nombre de la instancia.
+- **addMouseListener**(OIS::MouseListener *mouseListener, const std::string& instanceName): **añade** un **listener de raton**, en el cual puedes poner un nombre de la instancia.
+- **removeKeyListener**(OIS::KeyListener *keyListener): **elimina** un **listener de teclado**, usando su **valor**.
+- **removeMouseListener**(OIS::MouseListener *mouseListener): **elimina** un **listener de raton**, usando su **valor**.
+- **removeKeyListener**(const std::string& instanceName): **elimina** un listener de teclado, usando su **nombre**.
+- **removeMouseListener**(const std::string& instanceName): **elimina** un listener de raton, usando su **nombre**.
+- **removeAllListeners**(): **elimina todos** los **listeners**.
+- **removeAllKeyListeners**(): **elimina todos** los **listeners** del **teclado**.
+- **removeAllMouseListeners**(): **elimina todos** los **listeners** del **ratón**.
+- **getMouse**(): **devuelve** la situacion del **ratón**.
+- **getKeyboard**(): **devuelve** la situacion del **teclado**.
+
+### OIS::KeyListener
+Es una clase abstracta pura propia de OIS que es como se muestra aquí
+```
+class KeyListener
+	{
+	public:
+		virtual ~KeyListener() {}
+		virtual bool keyPressed(const KeyEvent &arg) = 0;
+		virtual bool keyReleased(const KeyEvent &arg) = 0;
+};
+```
+Es necesario declarar `keyPressed` y `keyReleased` para que al menos el listener compile.
+
+### OIS::MouseListener
+Es una clase abstracta pura propia de OIS que es como se muestra aquí
+```
+class _OISExport MouseListener
+	{
+	public:
+		virtual ~MouseListener() {}
+		virtual bool mouseMoved( const MouseEvent &arg ) = 0;
+		virtual bool mousePressed( const MouseEvent &arg, MouseButtonID id ) = 0;
+		virtual bool mouseReleased( const MouseEvent &arg, MouseButtonID id ) = 0;
+};
+```
+Es necesario declarar `mouseMoved`, `mousePressed` y  `mouseRealeased` para que al menos el listener compile.
+
+
+## Scene
 - **tick**(): es llamado por el GameManger cada tick del juego y se encarga de llamar el tick() de cada entidad de la escena.
 - **addListener**(MsgId, Component*): suscribe un componente a un tipo de mensaje.
 - **removeListener**(MsgId, Component): desuscribe un componente a un tipo de mensaje.
@@ -17,14 +62,14 @@ Aquí se expone la API de los diferentes objetos con parámetros y descripción 
 - **getNameOf**(EntityID): devuelve el nombre de la entidad con ese identificador.
 - **getIdOf**(string): devuelve el identificador de la entidad con ese nombre.
 - **getComponentOf**<T>(EntityId || string): devuelve el componente de tipo T de la entidad identificada por parámetro.
-#### Entity
+## Entity
 - **tick**(): es llamado por la escena a la que pertenece cada tick del juego. Llama al Update and Late Update de cada componente que lo componga.
 - **addComponent**(Component*): añade un componente al vector de componentes.
 - **reciveMsg**(Msg): añade el mensaje a la cola de mensajes de la entidad.
 - **getId**():devuelve el identificador de la entidad.
 - **getName**(): devuelve el nombre de la entidad.
 - **getScene**(): devuelve un puntero a la escena a la que pertenece.
-#### Component
+## Component
 - virtual **awake**(): Método llamado justo después de inicializarse el componente.
 - virtual **start**(): Método llamado justo después de awake.
 - virtual **update**(): Método llamado cada tick del juego.
@@ -35,5 +80,5 @@ Aquí se expone la API de los diferentes objetos con parámetros y descripción 
 - **disable**(): deshabilita el componente.
 - **getEntity**(): devuelve un puntero a la entidad propietaria del componente.
 - protected **sendMsg**(Ms):envía mensajes a los destinatarios apropiados.
-##### ObjectsFactory
+## ObjectsFactory
 - **create**(ObjectType, vector<void*>): crea y devuelve un puntero a una entidad pasada por parámetro.
