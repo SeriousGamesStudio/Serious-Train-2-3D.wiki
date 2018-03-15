@@ -53,7 +53,7 @@ Personaje (Position pos_, ...): pos(pos_), ...
 {
 }
 ```
-- el **sufijo** `_c` en el nombre de la clase indica que es un componente.
+- el **sufijo** `_c` en el nombre de la clase indica que es un componente. Ejemplo:`RigidBody_c`
 - Queda prohibido el uso de _magic numbers_. Se debe reemplazar cada constante por su respectivo `#define` o su definición como `const` (más c++ correct) que identifique lo que representa en código.
 - Siempre se debe usar indentación en cada bloque de código. Estandardizado a 4 espacios.
 - Cada `#define` deberá ser escrito en letras mayúsculas sin excepción. Si la definición consiste en más de una palabra, estas deberán separarse por guiones bajos ('_') `POR_EJEMPLO_ASI`.
