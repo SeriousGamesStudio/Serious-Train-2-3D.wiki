@@ -41,7 +41,7 @@ Es necesario declarar `keyPressed` y `keyReleased` para que al menos el listener
 ### OIS::MouseListener
 Es una clase abstracta pura propia de OIS que es como se muestra aquí
 ```
-class _OISExport MouseListener
+class MouseListener
 	{
 	public:
 		virtual ~MouseListener() {}
