@@ -32,6 +32,7 @@ Personaje(Position pos_, Sprite& sprite_): pos(pos_), sprite(sprite_)
 ```
 - Se permite y se alenta a la utilización de los valores booleanos implícitos en el control de flujo de código, así como la aritmética booleana.
 - Los operadores ternarios son **bien**.
+- Se restringe el uso de `using namespace` a métodos concretos, prohibiendo el uso al principio de archivo para así evitar colisiones de nomenclatura
 ### Para poder identificar de forma facil y sencilla la naturaleza de las variables y tipos se ha de utilizar el siguiente canon de codificación:
 - Ninguna variable empieza por un número.
 - Las variables privadas llevan ‘_’ (guión bajo) como prefijo.
