@@ -1,4 +1,3 @@
-## Historia
 
 La historia va ligada al desarrollo de los niveles de manera que cada misión de la historia es el trayecto de una localidad del mapa a otra. 
 
@@ -7,7 +6,7 @@ Todas las localidades del país están conectadas por vías de tren, ya que es e
 A parte de esta historia lineal, también se puede completar misiones especiales con pequeñas historias independientes que otorgan al jugador de más riquezas para poder comprar más mejoras y armas en la historia principal. 
 
 
-### Prólogo (antes del menú)
+## Prólogo (antes del menú)
 
 -En la primera entrega de nuestro juego, Sam McConaughey acaba llegando a una ciudad fortificada donde se encontraban los pocos supervivientes que había. Consiguió, tras sus duros viajes, exterminar a la gran mayoría de los infectados, los suficientes como para que los supervivientes pudieran asentarse en pequeñas colonias en el país más seguro que había. 
 
@@ -18,7 +17,7 @@ A parte de esta historia lineal, también se puede completar misiones especiales
 -Con los conocimientos que te transmitió, ahora eres el único capaz de desplazarse entre los asentamientos gracias al poderoso legado de tu padre para transportar todo tipo de mercancías y alimentos. Sumérgete de nuevo en el Ubi Trinus para luchar y sobrevivir o toda la humanidad se extinguirá… Esta vez de verdad. 
 
 
-### Historia principal 
+## Historia principal 
 
 
 #### 1- Introducción (meter al jugador en la situación principal)
