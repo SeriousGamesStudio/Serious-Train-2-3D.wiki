@@ -22,19 +22,19 @@ A parte de esta historia lineal, también se puede completar misiones especiales
 
 #### 1- Introducción (meter al jugador en la situación principal)
 
-• Te encuentras en la localidad de nombre1 donde se asentó tu padre hace años atrás y dónde te has criado todo este tiempo. Has aprendido todas las habilidades y conocimientos que tu padre te ha podido transmitir y ahora eres propietario del Ubi Trinus. Tu primera misión es encomendada por el jefe de tu asentamiento: llevar una serie de provisiones a la localidad más cercana llamada nombre2. Además, extrañamente lleva un par de días sin comunicación y has de llevarles instrumental para arreglar la transmisión por radio. No debería tener mucha complicación ya que se encuentra muy próxima. Pero no vas a estar solo.
+• Te encuentras en la localidad de Niart donde se asentó tu padre hace años atrás y dónde te has criado todo este tiempo. Has aprendido todas las habilidades y conocimientos que tu padre te ha podido transmitir y ahora eres propietario del Ubi Trinus. Tu primera misión es encomendada por el jefe de tu asentamiento: llevar una serie de provisiones a la localidad más cercana llamada Anacsot. Además, extrañamente lleva un par de días sin comunicación y has de llevarles instrumental para arreglar la transmisión por radio. No debería tener mucha complicación ya que se encuentra muy próxima. Pero no vas a estar solo.
 
 #### 2 - Primer problema 
 
-• No te puedes creer lo que ves al llegar...toda la localidad de nombre2 está completamente destruida. Tenía unas defensas muy pobres, pero supuestamente el virus estaba totalmente controlado dentro de las localidades desde hace ya varios años. Tienes que volver a tu localidad e informar rápidamente a tu jefe de asentamiento, todo el país debe ser informado y dar alerta roja.
+• No te puedes creer lo que ves al llegar...toda la localidad de Anacsot está completamente destruida. Tenía unas defensas muy pobres, pero supuestamente el virus estaba totalmente controlado dentro de las localidades desde hace ya varios años. Tienes que volver a tu localidad e informar rápidamente a tu jefe de asentamiento, todo el país debe ser informado y dar alerta roja.
 
 #### 3 - Necesidad de transmisión
 
-• Tras volver a tu localidad, te afirman que no era normal lo que estaba sucediendo. En las últimas transmisiones que se habían recibido de los encargados de la comunicación de nombre2, hablaban de forma extraña y decían que habían empezado a ver más zombies por los alrededores de lo habitual. Para colmo, resulta que el transmisor de radio de tu localidad empieza a dar los mismos fallos, parece como si hubiera interferencias. Hay prioridad máxima de dar la alerta roja a todas las localidades del país. Te encomiendan acercarte a la siguiente localidad: nombre3, donde se sitúa la gran antena de radio y así poder informar a todo el mundo. El tiempo vuela, así que corre.
+• Tras volver a tu localidad, te afirman que no era normal lo que estaba sucediendo. En las últimas transmisiones que se habían recibido de los encargados de la comunicación de Anacsot, hablaban de forma extraña y decían que habían empezado a ver más zombies por los alrededores de lo habitual. Para colmo, resulta que el transmisor de radio de tu localidad empieza a dar los mismos fallos, parece como si hubiera interferencias. Hay prioridad máxima de dar la alerta roja a todas las localidades del país. Te encomiendan acercarte a la siguiente localidad: Onalos, donde se sitúa la gran antena de radio y así poder informar a todo el mundo. El tiempo vuela, así que corre.
 
 #### 4 - Interferencias
 
-• Consigues llegar a nombre3 donde se encuentra la radio. El jefe del asentamiento y los expertos te comentan lo ocurrido un poco más a fondo. Resulta que hace 3 días empezó a haber interferencias apenas imperceptibles e insignificantes en todas las regiones del país. Como no provocaban nada extraño, más que la presencia, no le dieron importancia, hasta que la intensidad de las interferencias incrementó exponencialmente en tan solo dos días. A día de ayer sólo conseguían tener comunicación con las localidades colindantes. 
+• Consigues llegar a Onalos donde se encuentra la radio. El jefe del asentamiento y los expertos te comentan lo ocurrido un poco más a fondo. Resulta que hace 3 días empezó a haber interferencias apenas imperceptibles e insignificantes en todas las regiones del país. Como no provocaban nada extraño, más que la presencia, no le dieron importancia, hasta que la intensidad de las interferencias incrementó exponencialmente en tan solo dos días. A día de ayer sólo conseguían tener comunicación con las localidades colindantes. 
 Pero no todo son malas noticias: se ha logrado descubrir de dónde proviene la interferencia, está en un punto del mapa solo un poco antes de llegar a los límites del país. Nadie está mejor preparado que tú para llevar a cabo semejante misión. Antes de partir, decides acercarte a tu localidad para que te informen de más datos y prepararte lo mejor posible.
 
 #### 4 Especial - El almacén
@@ -43,12 +43,12 @@ Pero no todo son malas noticias: se ha logrado descubrir de dónde proviene la i
 
 #### 5 - Misión prioritaria: Llegar al punto de las interferencias
 
-• Tu comandante te confirma que debes ir al punto del mapa desde donde proceden las interferencias, pero está demasiado lejos y has de ir parando en las distintas localidades para repostar, y de paso también informar y llevar provisiones a las distintas localidades a las que vayas accediendo. Has cargado el Ubi Trinus hasta arriba de provisiones, así que, aparte de sobrevivir, has de encargarte de que lleguen las máximas posibles. Ésta va a ser tu misión prioritaria por un buen tiempo. Tu primera parada será en nombre4, la localidad más grande del país.
+• Tu comandante te confirma que debes ir al punto del mapa desde donde proceden las interferencias, pero está demasiado lejos y has de ir parando en las distintas localidades para repostar, y de paso también informar y llevar provisiones a las distintas localidades a las que vayas accediendo. Has cargado el Ubi Trinus hasta arriba de provisiones, así que, aparte de sobrevivir, has de encargarte de que lleguen las máximas posibles. Ésta va a ser tu misión prioritaria por un buen tiempo. Tu primera parada será en Ajrob, la localidad más grande del país.
 
 
 #### 6 - Conociendo las buenas defensas
 
-• Alguna vez habías pasado por nombre4, pero no puedes evitar asombrarte al ver de nuevo la tremenda fortificación y defensa que la rodea, sin lugar a dudas es la más extensa y protegida que hay. Informas a los jefes de la localidad, de todo lo ocurrido. Rápidamente se ponen manos a la obra para incrementar aún más las defensas de la ciudad, y te comentan que no hace falta que les proporciones por ahora ningún recurso, ya que tienen los almacenes hasta arriba. Te ofrecen repostar y hasta cargar el tren de más mercancías suyas. Se lo agradeces y te preparas para partir a la siguiente ciudad.
+• Alguna vez habías pasado por Ajrob, pero no puedes evitar asombrarte al ver de nuevo la tremenda fortificación y defensa que la rodea, sin lugar a dudas es la más extensa y protegida que hay. Informas a los jefes de la localidad, de todo lo ocurrido. Rápidamente se ponen manos a la obra para incrementar aún más las defensas de la ciudad, y te comentan que no hace falta que les proporciones por ahora ningún recurso, ya que tienen los almacenes hasta arriba. Te ofrecen repostar y hasta cargar el tren de más mercancías suyas. Se lo agradeces y te preparas para partir a la siguiente ciudad.
 
 
 #### 6 especial 
@@ -67,11 +67,11 @@ agetro
 
 ordnajela
 
-ajrob
+ajrob - nombre4
 
 onac
 
-onalos
+onalos - nombre3
 
 ocsicnarf
 
@@ -83,10 +83,10 @@ rasec
 
 ateirruaj
 
-anacsot
+anacsot - nombre2
 
 
 
 mulosnon
 
-niart
+niart - nombre1
