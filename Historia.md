@@ -51,7 +51,9 @@ Pero no todo son malas noticias: se ha logrado descubrir de dónde proviene la i
 • Alguna vez habías pasado por Ajrob, pero no puedes evitar asombrarte al ver de nuevo la tremenda fortificación y defensa que la rodea, sin lugar a dudas es la más extensa y protegida que hay. Informas a los jefes de la localidad, de todo lo ocurrido. Rápidamente se ponen manos a la obra para incrementar aún más las defensas de la ciudad, y te comentan que no hace falta que les proporciones por ahora ningún recurso, ya que tienen los almacenes hasta arriba. Te ofrecen repostar y hasta cargar el tren de más mercancías suyas. Se lo agradeces y te preparas para partir a la siguiente ciudad.
 
 
-#### 6 especial 
+#### 6 especial - Las armas de Ajrob
+
+• Ajrob supera a las demás ciudades en todo: recursos, defensas y, sobre todo, armas. Te plantean los jefes de allí por si te interesaría dirigirte a un pueblo un poco apartado de la ciudad que es el encargado de fabricar todas las armas para Ajrob, y una vez allí con un certificado que se te proporciona, obtener un arma especial que allí reside. En esta misión, además, se te proporcionan herramientas para reparar el tren mientras viajas al pueblo. Dichas herramientas son muy delicadas y no pueden salir de la zona cercana a la gran ciudad, ya que se inutilizarían debido al magnetismo que rodea el país más allá de la zona. Pero para esta misión se te pueden proporcionar perfectamente. Estás a punto de recibir un arma que se considera una reliquia en todo el país. ¿Aceptas la misión?
 
 
 ![](https://i.imgur.com/HExE5tL.png)
