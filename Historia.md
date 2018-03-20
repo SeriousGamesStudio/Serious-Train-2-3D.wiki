@@ -56,6 +56,14 @@ Pero no todo son malas noticias: se ha logrado descubrir de dónde proviene la i
 • Ajrob supera a las demás ciudades en todo: recursos, defensas y, sobre todo, armas. Te plantean los jefes de allí por si te interesaría dirigirte a un pueblo un poco apartado de la ciudad que es el encargado de fabricar todas las armas para Ajrob, y una vez allí con un certificado que se te proporciona, obtener un arma especial que allí reside. En esta misión, además, se te proporcionan herramientas para reparar el tren mientras viajas al pueblo. Dichas herramientas son muy delicadas y no pueden salir de la zona cercana a la gran ciudad, ya que se inutilizarían debido al magnetismo que rodea el país más allá de la zona. Pero para esta misión se te pueden proporcionar perfectamente. Estás a punto de recibir un arma que se considera una reliquia en todo el país. ¿Aceptas la misión?
 
 
+
+### Continuación de la historia
+
+Como no da tiempo ni de coña a poner todo esto, resumo el resto de la historia por acá por el di tú.
+
+La cosa es que te vas por ahí al salir de Ajrob, cruzas unas 2-3 ciudades y llegas al sitio de las interferencias. Por lo visto reside allí un zombie malo malísimo que controla el magnetismo de las cosas y provoca las interferencias. Hay un nivel de lucha contra el malo este, y una vez te lo cargues vuelves sobre tus pasos hacia las ciudades que habías recorrido, para informar de todo y comprobar que la comunicación por radio ya va bien. 
+Peeeeeeeeeeeeeeero resulta que al llegar a la ciudad tocha te la encuentras arrasada baia, y de ahi a las demás a las que accedes, acabando por la de Niart. Tu ciudad tambien está arrasada, y un superviviente que había por ahi arrastrandose te dice to lo que ha pasao, que hay muchos zombis y se han cargao las defensas y que estamos perdidos y que blablabla y no se si acabar aqui la historia que eso seria mu soso o decir de atacar a un sitio de concentracion masiva de zombis o huir a otra ciudad o yo que se
+
 ![](https://i.imgur.com/HExE5tL.png)
 
 
