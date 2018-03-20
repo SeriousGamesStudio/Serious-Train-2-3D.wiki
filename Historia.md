@@ -62,6 +62,7 @@ Pero no todo son malas noticias: se ha logrado descubrir de dónde proviene la i
 Como no da tiempo ni de coña a poner todo esto, resumo el resto de la historia por acá por el di tú.
 
 La cosa es que te vas por ahí al salir de Ajrob, cruzas unas 2-3 ciudades y llegas al sitio de las interferencias. Por lo visto reside allí un zombie malo malísimo que controla el magnetismo de las cosas y provoca las interferencias. Hay un nivel de lucha contra el malo este, y una vez te lo cargues vuelves sobre tus pasos hacia las ciudades que habías recorrido, para informar de todo y comprobar que la comunicación por radio ya va bien. 
+
 Peeeeeeeeeeeeeeero resulta que al llegar a la ciudad tocha te la encuentras arrasada baia, y de ahi a las demás a las que accedes, acabando por la de Niart. Tu ciudad tambien está arrasada, y un superviviente que había por ahi arrastrandose te dice to lo que ha pasao, que hay muchos zombis y se han cargao las defensas y que estamos perdidos y que blablabla y no se si acabar aqui la historia que eso seria mu soso o decir de atacar a un sitio de concentracion masiva de zombis o huir a otra ciudad o yo que se
 
 ![](https://i.imgur.com/HExE5tL.png)
