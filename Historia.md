@@ -44,7 +44,16 @@ Pero no todo son malas noticias: se ha logrado descubrir de dónde proviene la i
 
 #### 5 - Misión prioritaria: Llegar al punto de las interferencias
 
-• Tu comandante te confirma que debes ir al punto del mapa desde donde proceden las interferencias, pero está demasiado lejos y has de ir parando en las distintas localidades para repostar, y de paso también informar y llevar provisiones a las distintas localidades a las que vayas accediendo. Has cargado el Ubi Trinus hasta arriba de provisiones, así que, aparte de sobrevivir, has de encargarte de que lleguen las máximas posibles. Ésta va a ser tu misión prioritaria por un buen tiempo. 
+• Tu comandante te confirma que debes ir al punto del mapa desde donde proceden las interferencias, pero está demasiado lejos y has de ir parando en las distintas localidades para repostar, y de paso también informar y llevar provisiones a las distintas localidades a las que vayas accediendo. Has cargado el Ubi Trinus hasta arriba de provisiones, así que, aparte de sobrevivir, has de encargarte de que lleguen las máximas posibles. Ésta va a ser tu misión prioritaria por un buen tiempo. Tu primera parada será en nombre4, la localidad más grande del país.
+
+
+#### 6 - Conociendo las buenas defensas
+
+• Alguna vez habías pasado por nombre4, pero no puedes evitar asombrarte al ver de nuevo la tremenda fortificación y defensa que la rodea, sin lugar a dudas es la más extensa y protegida que hay. Informas a los jefes de la localidad, de todo lo ocurrido. Rápidamente se ponen manos a la obra para incrementar aún más las defensas de la ciudad, y te comentan que no hace falta que les proporciones por ahora ningún recurso, ya que tienen los almacenes hasta arriba. Te ofrecen repostar y hasta cargar el tren de más mercancías suyas. Se lo agradeces y te preparas para partir a la siguiente ciudad.
+
+
+#### 6 especial 
+
 
 ![](https://i.imgur.com/HExE5tL.png)
 
