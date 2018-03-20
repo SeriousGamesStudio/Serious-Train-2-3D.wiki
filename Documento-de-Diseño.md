@@ -113,6 +113,8 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
        5- Nivel con poca visibilidad (niebla).
 
+       6- Nivel con obstaculos en la vía (se para el tren hasta que se quite el obstáculo y da mal rollo).
+
 
 ## Mapa
 
