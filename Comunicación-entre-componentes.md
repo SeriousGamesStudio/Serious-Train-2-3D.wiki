@@ -3,11 +3,15 @@ Para la comunicación entre componentes utilizaremos paso de mensajes.
 
 Entre ellos podemos diferenciar entre los **mensajes** y las **notificaciones**:
 ### Mensaje: 
-Es un objeto de tipo _Msg_ el cual consta de los siguientes campos:
-- Id: es de tipo enum class MsgId, (el cuál internamente es un unsigned int).
+
+Es un objeto que hereda del tipo _Msg_Base_ el cual consta de los siguientes campos:
+- Id: es de tipo enum class MsgId, (el cual internamente es un unsigned int).
 - sender: es el identificador de la entidad que ha generado el mensaje.
-- receiver: es el identificador de la entidad a la que va dirigida el mensaje.
-- info: es un puntero (void*) el cual apunta a información adicional.  
+- receiver: es el identificador de la entidad a la que va dirigida el mensaje.  
+
+
+Además de estos campos que recibe por herencia implementa atributos que contienen la información que transporta el mensaje.     
+Cada objeto heredero de Msg_Base debe de añadir su identificador al `enum` MsgId
   
        
 En función del valor de _receiver_ podemos los siguientes casos de comunicación:
@@ -15,7 +19,7 @@ En función del valor de _receiver_ podemos los siguientes casos de comunicació
 - _broadcast_ (0x000000): el mensaje no tiene un receptor concreto, por lo que es enviado a todas las entidades suscritas a ese mensaje.
 - _to other_: cualquier otro valor implicará que ese mensaje es enviado a la entidad portadora de ese id a través de escena.
 
-La responsabilidad del receptor es hacer casting de el puntero _info_ al tipo de struct que sea necesario para savar la información del mensaje.
+La responsabilidad del receptor el hacer casting del tipo de mensaje que espera para acceder a la información que almacena
 
 ### Notificación:
 No utiliza mensajes, el generador de la notificación llama directamente a los componentes suscritos a la notificación.
@@ -38,5 +42,5 @@ Se trata de un map donde la clave es un MsgId y el valor es un vector de listene
 - El sistema dota de una interfaz para que los componentes se puedan suscribir o desuscribir a un tipo de mensaje.
 - **Entrega de mensajes**: primero se comprueban si hay mensajes en el buffer, de ser así se vacían a la cola principal. A continuación se empieza a recorrer la cola de mensajes, enviando a todos los componentes suscritos al tipo de mensaje el mensaje en cuestión. Cuando se termine la cola debería haber quedado vacía.
 ## Recepción de mensajes
-La recepción de mensajes se hace centralizada un mismo método "`listen(Msg& msg)`" el cual debe ser obligatoriamente implementado por el componente en cuestión. Este método se debe encargar de reconocer el tipo de mensaje (mediante un switch) y saber qué hacer con él.  
+La recepción de mensajes se hace centralizada un mismo método "`listen(Msg_Base* msg)`" el cual debe ser obligatoriamente implementado por el componente en cuestión. Este método se debe encargar de reconocer el tipo de mensaje (mediante un switch) y saber qué hacer con él.  
 Es reponsabilidad del componente de darse de alta a los mensajes que le interesen en el método "`start()`" así como de rellenar completamente el método `listen(msg)` con todos los mensajes a los que está o estará suscrito durante su ciclo de vida
