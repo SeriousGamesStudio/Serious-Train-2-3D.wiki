@@ -57,7 +57,7 @@ Es necesario declarar `mouseMoved`, `mousePressed` y  `mouseRealeased` para que 
 - **tick**(): es llamado por el GameManger cada tick del juego y se encarga de llamar el tick() de cada entidad de la escena.
 - **addListener**(MsgId, Component*): suscribe un componente a un tipo de mensaje.
 - **removeListener**(MsgId, Component*): desuscribe un componente a un tipo de mensaje.
-- **reciveMsg**(Msg&): introduce el mensaje a la cola de mensajes.
+- **reciveMsg**(Msg_Base*): introduce el mensaje a la cola de mensajes.
 - **whoIs**(EntityID || string): devuelve un puntero a la entidad identificada por alguno de los parámetros.
 - **getNameOf**(EntityID): devuelve el nombre de la entidad con ese identificador.
 - **getIdOf**(string): devuelve el identificador de la entidad con ese nombre.
