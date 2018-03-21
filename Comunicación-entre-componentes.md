@@ -44,3 +44,62 @@ Se trata de un map donde la clave es un MsgId y el valor es un vector de listene
 ## Recepción de mensajes
 La recepción de mensajes se hace centralizada un mismo método "`listen(Msg_Base* msg)`" el cual debe ser obligatoriamente implementado por el componente en cuestión. Este método se debe encargar de reconocer el tipo de mensaje (mediante un switch) y saber qué hacer con él.  
 Es reponsabilidad del componente de darse de alta a los mensajes que le interesen en el método "`start()`" así como de rellenar completamente el método `listen(msg)` con todos los mensajes a los que está o estará suscrito durante su ciclo de vida
+# Cómo usarlo
+## Crear un nuevo mensaje
+En el archivo `Notifications.h`:
+- Añadir un identificador único:
+```
+enum class MsgId: unsigned int 
+{
+    EXAMPLE
+}
+```
+- Creamos el nuevo tipo de mensaje dentro del `namespace Msg` heredando de `Msg_Base` de la siguiente manera:
+```
+namespace Msg
+{
+    struct MsgExample:
+         public Msg_Base
+    {
+        MsgExample(EntityId sender, EntityId reciever, ...Args/*Atributos propios*/):
+            Msg_Base(MsgId::EXAMPLE, sender, reciever), /*Inicializar los atributos propios*/
+        {}
+        ~MsgExample(){};
+         //Atributos propios del tipo de mensaje
+         ExampleType a;
+         ExampleType2 b;
+         ...
+
+    }
+}
+```
+## Mandar un mensaje
+Simplemente se llama a la función sendMsg de la siguiente manera:
+```
+EntityId target;
+sendMsg(new MsgExample(_myEntity->getId(), target, /*Los datos que queramos enviar*/));
+```
+Recordamos que target puede tener los siguientes valores:
+- `target = Msg::self` -> el mensaje será enviado a la propia entidad.
+- `target = Msg::broadcast` -> el mensaje será enviado a todas las entidades.
+- `target = someValue` -> el mensaje será enviado a un entidad en concreto.
+Notas:
+- Si se quiere enviar un mensaje a la propia entidad es mucho más eficiente utilizar Msg::self como target en ver de volver a poner la id de la entidad.
+
+## Recibir un mensajes
+Para recibir mensajes simplemente hay que implementar la `virtual function` listen(Msg_Base*) de la siguiente manera:
+- En el `.h`:
+`virtual void listen(Msg_Base* msg);`
+- En el `.cpp`:
+```
+void listen(Msg_Base* msg)
+{
+    switch(msg->id)
+    {
+    case MsgId::EXAMPLE:
+        MsgExample* p = static_cast<MsgExample*>(msg);
+        /* DO STUFF */
+        break:
+    }
+}
+```
