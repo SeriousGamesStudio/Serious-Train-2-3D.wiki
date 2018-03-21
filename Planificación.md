@@ -89,10 +89,10 @@ Lectura input
 - Documento de diseño, planificación, tareas, github
 
 #### Entrega Hito 1:
-- Compilación de Ogre, cámara (personaje moviéndose y orientándose), plano, disparo.
+- Compilación de Ogre, cámara (personaje moviéndose y orientándose), plano.
 
 #### Entrega Hito 2:
-- Nivel jugable, menús, enemigos
+- Nivel jugable, menús, enemigos , disparo
  
 #### Entrega Hito final:
  - Página web, juego donete, en steam, 15k descargas
