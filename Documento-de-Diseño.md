@@ -81,15 +81,37 @@ Para poder explicar correctamente este apartado del juego, vamos a dividirlo en 
 
 ## Menús
 
-- Menú pausa → continuar, salir, reiniciar nivel, controles, sonido. 
-- Menú inicio → simple, modo historia, controles, cambio idioma. 
-- Menú historia → para mostrar la historia, se puede saltar. 
-- Menú controles → controles que se puedan cambiar. 
-- Menú taller → antes de comenzar cada nivel, seleccionar las dos armas y los objetos para los slots en el tren. Tres apartados: tren, tienda (comprar) y mapa. 
-- Menú mapa → entre ciudades, historia lineal y posibilidad de hacer viajes libres (misiones especiales) para conseguir dinero. Los niveles van a ser muchos y cortos. 
-- Menú ganar → Avanzar historia, recompensas. 
-- Menú perder → imagen o animación rápida, preguntar si se reinicia o se vuelve al menú anterior.
+### Menú de inicio 
+Un menu simple, que será la pantalla de inicio del juego, las siguientes opciones: 
+  - Modo historia: Te llevara al menú del modo historia que se explicará más adelante.
+  - Configuración: Te redigirá al menú de Configuración.
+  - Salir: sale del juego.
 
+### Menú de configuración
+Un menu para tocar la configuración del juego como el sonido, cambiar el idioma y reasignar los controles, aparte de eso solo tendra la opción de volver al anterior estado a este.
+
+### Menú de pausa
+Este surgirá cuando se pare el juego, en lo que que juego respecte, (la parte de matar zombies). Solo tendrá disponible las siguientes opciones.
+  - Continuar: proseguirá con el juego.
+  - Salir: para salir del nivel actual.
+  - Reiniciar nivel: reiniciar el nivel actual.
+  - Configuración: ir al menu de configuración.
+
+### Menú historia 
+Para poder realizar la historia y acceder a las misiones del juego, aun por definir lo que habrá aqui de forma definitiva, pero si habra una opcion de seguir con la historia.
+
+### Menú Taller
+Sale antes de comenzar cada nivel, sirve para seleccionar las dos armas y los objetos para los slots en el tren. 
+Tres apartados: tren, tienda (comprar) y mapa. 
+
+### Menú mapa 
+Para moverte entre las ciudades, una historia lineal y posibilidad de hacer viajes libres (misiones especiales) para conseguir dinero. Los niveles van a ser muchos y cortos.
+
+### Menú ganar 
+Sale al acabar con exito un nivel el cual te dirá las recompensas obtenidas y te dara la opción de continuar la historia.
+
+### Menú perder 
+Imagen o animación rápida, preguntar si se reinicia o se vuelve al menú anterior.
 
 ## Niveles
 
