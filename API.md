@@ -80,5 +80,10 @@ Es necesario declarar `mouseMoved`, `mousePressed` y  `mouseRealeased` para que 
 - **disable**(): deshabilita el componente.
 - **getEntity**(): devuelve un puntero a la entidad propietaria del componente.
 - protected **sendMsg**(Msg_Base* msg):envía mensajes a los destinatarios apropiados.
+### Cómo crear un nuevo componente
+- En el fichero `Components.h` añades un nuevo enumerado en el enumerado `ComponentType`.
+- En el mismo fichero incluyes el `.h` del componente que estás haciendo.
+- Incluye `Components.h` en el `.cpp` del nuevo componente
+- En la constructora por herencia de `Component` añades como segundo parámetro el enumerado que acabas de definir.
 ## ObjectsFactory
 - **create**(ObjectType, vector<void*>): crea y devuelve un puntero a una entidad pasada por parámetro.
