@@ -11,7 +11,15 @@ Aquí se expone la API de los diferentes objetos con parámetros y descripción 
 - **changeScene**(Scene*): reemplaza la escena actual por la pasado por parámetro.
 
 ## InputManager
-- **initInputManager**(): **Inicializa** todas las cosas necesarias para detectar ratón y teclado, **devuelve un booleano** si ha tenido **exito**.
+Se encarga de todas las funciones del input, es decir, de capturar el teclado y raton, se basa en la librería OIS, ya que tiene compatibilidad con la ventana de ogre, y su implementación es bastante sencilla.
+### Funciones
+#### initInputManager(void)
+**Inicializa** todas las cosas necesarias para detectar ratón y teclado, **devuelve un booleano** si ha tenido **exito**. Solo se usa una vez, ya que es un singleton.
+Forma de uso
+```
+// al iniciar el programa y siempre despues de iniciar el GraphicsManager
+initInputManager();
+```
 - **update**(): Es llamado por Game. **Actualiza** la situacion del teclado y del ratón.
 - **addKeyListener**(OIS::KeyListener *keyListener, const std::string& instanceName): **añade** un **listener de teclado**, en el cual puedes poner un nombre de la instancia.
 - **addMouseListener**(OIS::MouseListener *mouseListener, const std::string& instanceName): **añade** un **listener de raton**, en el cual puedes poner un nombre de la instancia.
