@@ -52,6 +52,8 @@ class MouseListener
 ```
 Es necesario declarar `mouseMoved`, `mousePressed` y  `mouseRealeased` para que al menos el listener compile.
 
+## SoundManager
+soniquetes y esas cosas
 
 ## Scene
 - **tick**(): es llamado por el GameManger cada tick del juego y se encarga de llamar el tick() de cada entidad de la escena.
