@@ -13,25 +13,101 @@ Aquí se expone la API de los diferentes objetos con parámetros y descripción 
 ## InputManager
 Se encarga de todas las funciones del input, es decir, de capturar el teclado y raton, se basa en la librería OIS, ya que tiene compatibilidad con la ventana de ogre, y su implementación es bastante sencilla.
 ### Funciones
-#### initInputManager(void)
-**Inicializa** todas las cosas necesarias para detectar ratón y teclado, **devuelve un booleano** si ha tenido **exito**. Solo se usa una vez, ya que es un singleton.
-Forma de uso
+#### void initialise(Ogre::RenderWindow * Window)
+**Inicializa** todas las cosas necesarias para detectar ratón y teclado. **Solo se usa una vez**, ya que es un singleton y no se tiene que inicializar más que una vez.
+Forma de uso.
 ```
 // al iniciar el programa y siempre despues de iniciar el GraphicsManager
-initInputManager();
+Ogre::RenderWindow * Window = graphicsManager.getWindow();
+// Necesita la ventana de Ogre para para poder iniciar.
+inputManager->initialise(Window);
 ```
-- **update**(): Es llamado por Game. **Actualiza** la situacion del teclado y del ratón.
-- **addKeyListener**(OIS::KeyListener *keyListener, const std::string& instanceName): **añade** un **listener de teclado**, en el cual puedes poner un nombre de la instancia.
-- **addMouseListener**(OIS::MouseListener *mouseListener, const std::string& instanceName): **añade** un **listener de raton**, en el cual puedes poner un nombre de la instancia.
-- **removeKeyListener**(OIS::KeyListener *keyListener): **elimina** un **listener de teclado**, usando su **valor**.
-- **removeMouseListener**(OIS::MouseListener *mouseListener): **elimina** un **listener de raton**, usando su **valor**.
-- **removeKeyListener**(const std::string& instanceName): **elimina** un listener de teclado, usando su **nombre**.
-- **removeMouseListener**(const std::string& instanceName): **elimina** un listener de raton, usando su **nombre**.
-- **removeAllListeners**(): **elimina todos** los **listeners**.
-- **removeAllKeyListeners**(): **elimina todos** los **listeners** del **teclado**.
-- **removeAllMouseListeners**(): **elimina todos** los **listeners** del **ratón**.
-- **getMouse**(): **devuelve** la situacion del **ratón**.
-- **getKeyboard**(): **devuelve** la situacion del **teclado**.
+#### void capture(void)
+**Actualiza** la situacion del **teclado** y del **ratón**. El se encarga de llamar a los listeners de cada uno. Su uso correcto es en el ciclo de juego antes de la actualización de la escena.
+Forma de uso:
+```
+//simple
+inputManager->capture();
+```
+
+#### void addKeyListener(OIS::KeyListener *keyListener, const std::string& instanceName)
+**Añade** un **listener de teclado**, en el cual puedes poner un nombre de la instancia. El uso e implementacion de la clase `OIS::KeyListener` se explicará más adelante. Esta función cuanto menos la uses de forma directa mejor.
+Forma de uso:
+```
+//imaginando que esta clase hija de la clase OIS::KeyListener
+KeyComponent * kC = new KeyComponent(/* random params*/);
+
+inputManager->addKeyListener(kC,"keyListener");
+```
+
+#### void addMouseListener(OIS::MouseListener *mouseListener, const std::string& instanceName)
+**Añade** un **listener de ratón**, en el cual puedes poner un nombre de la instancia. El uso e implementacion de la clase `OIS::MouseListener` se explicará más adelante. Esta función cuanto menos la uses de forma directa mejor.
+Forma de uso:
+```
+//imaginando que esta clase hija de la clase OIS::KeyListener
+MouseComponent* mC = new MouseComponent(/* random params*/);
+
+inputManager->addMouseListener(mC,"mouseListener");
+```
+
+#### void removeKeyListener(OIS::KeyListener *keyListener)
+**Elimina** un **listener de teclado**, usando la propia **instancia**. Uso recomendable en la destructora del listener. Forma de uso:
+```
+// suponiendo 2 cosas, que esto es dentro de un objeto que es o hereda de uno OIS::Keylistener, 
+// y guardamos un puntero del InputManager
+inputManager->removeKeyListener(this);
+```
+#### void removeKeyListener(const std::string& instanceName)
+**Elimina** un **listener de teclado**, usando su **nombre**. Este se evitara usarlo a toda costa ya que no guradaremos el nombre del listener. Su forma de uso es muy parecida al anterior método.
+
+#### void removeMouseListener(OIS::MouseListener *mouseListener)
+**Elimina** un **listener de Mouse**, usando la propia **instancia**. Uso recomendable en la destructora del listener. Forma de uso:
+```
+// suponiendo 2 cosas, que esto es dentro de un objeto que es un OIS::MouseListener o hereda de uno, 
+// y guardamos un puntero del InputManager
+inputManager->removeMouseListener(this);
+```
+
+#### void removeMouseListener(const std::string& instanceName)
+**Elimina** un **listener de teclado**, usando su **nombre**. Este se evitara usarlo a toda costa ya que no guradaremos el nombre del listener. Su forma de uso es muy parecida al anterior método.
+
+#### void removeAllListeners(void)
+**Elimina todos** los **listeners**.
+Forma de uso:
+```
+inputManager->removeAllListeners();
+```
+#### void removeAllKeyListeners(void)
+**Elimina todos** los **listeners** del **teclado**.
+Forma de uso:
+```
+inputManager->removeAllKeyListeners();
+```
+#### void removeAllMouseListeners(void)
+**Elimina todos** los **listeners** del **ratón**.
+Forma de uso:
+```
+inputManager->removeAllMouseListeners();
+```
+#### OIS::Keyboard * getKeyboard(void)
+**Devuelve** la situacion del **teclado**. Con esto podremos acceder a las teclas pulsadas y otras cosas, para mas informacion consultar la documentación de OIS.
+Forma de uso:
+```
+// Para obtener si una tecla esta pulsada de forma directa. concretamente la tecla A
+if(inputManager->getKeyboard()->isKeyDown(OIS::KeyCode::A))
+  doSomething();
+// OIS::KeyCode es un enumerado donde estan las identificaciones de las teclas
+```
+#### OIS::Mouse * getMouse(void)
+**Devuelve** la situacion del **ratón**. Con esto podremos acceder a la posicion del ratón, botones pulsados y otras cosas, para mas informacion consultar la documentación de OIS.
+Forma de uso:
+```
+// Para obtener si un boton esta pulsado de forma directa. concretamente el botón izquierdo del raton.
+if(inputManager->getMouse()->getMouseState().buttonDown(OIS::MouseButtonID::MB_Left))
+  doSomething();
+// OIS::MouseButtonID es un enumerado donde estan las identificaciones de las botones del ratón,
+// tiene un total de 8 botones
+```
 
 ### OIS::KeyListener
 Es una clase abstracta pura propia de OIS que es como se muestra aquí
