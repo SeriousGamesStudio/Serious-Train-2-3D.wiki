@@ -80,7 +80,7 @@ EntityId target;
 sendMsg(new MsgExample(_myEntity->getId(), target, /*Los datos que queramos enviar*/));
 ```
 Recordamos que target puede tener los siguientes valores:
-- `target = Msg::self` -> el mensaje será enviado a la propia entidad.
+- `target = Msg_Base::self` -> el mensaje será enviado a la propia entidad.
 - `target = Msg::broadcast` -> el mensaje será enviado a todas las entidades.
 - `target = someValue` -> el mensaje será enviado a un entidad en concreto.
 Notas:
