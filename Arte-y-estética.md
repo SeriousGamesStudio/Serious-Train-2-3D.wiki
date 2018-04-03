@@ -1,7 +1,7 @@
 # Bases
 ## Estilo
 - Oscuro, tétrico, apagado y sombrío. 
--Similar al COD: World at War Zombis.
+- Similar al COD: World at War Zombis.
 ## Colores
 - Apagados, oscuros y secos.
 - Definir regla cromática, y gamma de colores (Adobe Color CC).
