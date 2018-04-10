@@ -10,7 +10,7 @@
 - Los zombies y enemigos tendrán movimientos bruscos, asimétricos, agresivos... Animaciones de correr/volar y atacar mientras corren/vuelan.
 - Personaje: brazos en primera persona. Tendrá un movimiento estable y fluido.
 - Objetos del tren: ciertas partes del tren tendrán animaciones. Estas son: señales de alarma rojas, luces parpadeantes, algún objeto colgante y traqueteo del tren.
--Armas: animaciones de recarga y disparo.
+- Armas: animaciones de recarga y disparo.
 
 
 
