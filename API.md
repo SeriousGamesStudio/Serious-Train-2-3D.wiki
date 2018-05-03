@@ -166,12 +166,6 @@ soniquetes y esas cosas
 - **disable**(): deshabilita el componente.
 - **getEntity**(): devuelve un puntero a la entidad propietaria del componente.
 - protected **sendMsg**(Msg_Base* msg):envía mensajes a los destinatarios apropiados.
-### Cómo crear un nuevo componente
-#### Components.h
-- En el fichero `Components.h` añades un nuevo enumerado en el enumerado `ComponentType`.
-- En el fichero `Components.h` añades una nueva entrada en getComponentString con el nuevo type que has creado y un string 
-- En el mismo fichero incluyes el `.h` del componente que estás haciendo.
-- Incluye `Components.h` en el `.cpp` del nuevo componente
-- En la constructora por herencia de `Component` añades como segundo parámetro el enumerado que acabas de definir.
+##### [Cómo crear un nuevo componente](https://github.com/SeriousGamesStudio/Serious-Train-2-3D/wiki/C%C3%B3mo-crear-un-nuevo-Componente)
 ## ObjectsFactory
 - **create**(ObjectType, vector<void*>): crea y devuelve un puntero a una entidad pasada por parámetro.
