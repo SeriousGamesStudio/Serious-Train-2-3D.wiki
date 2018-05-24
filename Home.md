@@ -19,3 +19,4 @@ Vienbenido a la güiqui del juego haora con un 50 % menos de faltas de hortograf
 - [Planificación](https://github.com/SeriousGamesStudio/Serious-Train-2-3D/wiki/Planificaci%C3%B3n)
 - [Estándares de código](https://github.com/SeriousGamesStudio/Serious-Train-2-3D/wiki/Est%C3%A1ndares-de-forma-y-estilo-de-c%C3%B3digo)
 
+[prensenFinal](https://docs.google.com/presentation/d/10PwGFUUTNLdN-zy3XFkoAhPAsaT2HqhLz6UFqoWd_X4/edit?usp=sharing)
