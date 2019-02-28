@@ -48,14 +48,14 @@ Es reponsabilidad del componente de darse de alta a los mensajes que le interese
 ## Crear un nuevo mensaje
 En el archivo `Notifications.h`:
 - Añadir un identificador único:
-```
+```c++
 enum class MsgId: unsigned int 
 {
     EXAMPLE
 }
 ```
 - Creamos el nuevo tipo de mensaje dentro del `namespace Msg` heredando de `Msg_Base` de la siguiente manera:
-```
+```c++
 namespace Msg
 {
     struct MsgExample:
@@ -75,7 +75,7 @@ namespace Msg
 ```
 ## Mandar un mensaje
 Simplemente se llama a la función sendMsg de la siguiente manera:
-```
+```c++
 EntityId target;
 sendMsg(new MsgExample(_myEntity->getId(), target, /*Los datos que queramos enviar*/));
 ```
@@ -91,7 +91,7 @@ Para recibir mensajes simplemente hay que implementar la `virtual function` list
 - En el `.h`:
 `virtual void listen(Msg_Base* msg);`
 - En el `.cpp`:
-```
+```c++
 void listen(Msg_Base* msg)
 {
     switch(msg->id)
